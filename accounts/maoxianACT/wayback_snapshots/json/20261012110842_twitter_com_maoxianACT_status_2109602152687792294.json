@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2109460466661822630",
+    "created_at": "2026-10-12T11:08:42.000Z",
+    "display_text_range": [
+      17,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T12:08:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109602152687792294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2107386235077685248",
+          "start": 0,
+          "username": "KillDie002ricee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109602152687792294",
+    "in_reply_to_user_id": "2107386235077685248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109595592917999965",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KillDie002ricee 我倒是能跟得上我想学的科目（语数英物化地）但是天天请假学校不同意"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2109460466661822630",
+        "created_at": "2026-10-12T11:08:42.000Z",
+        "display_text_range": [
+          17,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:08:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109602152687792294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2107386235077685248",
+              "start": 0,
+              "username": "KillDie002ricee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109602152687792294",
+        "in_reply_to_user_id": "2107386235077685248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109595592917999965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KillDie002ricee 我倒是能跟得上我想学的科目（语数英物化地）但是天天请假学校不同意"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107386235077685248",
+        "conversation_id": "2109460466661822630",
+        "created_at": "2026-10-12T10:42:38.000Z",
+        "display_text_range": [
+          12,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:42:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109595592917999965"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2029061443568713731",
+              "start": 0,
+              "username": "maoxianACT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109595592917999965",
+        "in_reply_to_user_id": "2029061443568713731",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109460466661822630",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maoxianACT 我也在考虑了，吃药早上真的晕死，一直请假又跟不上课TwT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女 | 老公@meph4786 💗@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 87,
+                "username": "meph4786"
+              },
+              {
+                "end": 109,
+                "start": 98,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 121,
+                "start": 112,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2109602152687792294",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1789187234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098629432894427136/JzYe6f7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1199,
+          "following_count": 88,
+          "like_count": 940,
+          "listed_count": 5,
+          "media_count": 225,
+          "tweet_count": 1266
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T08:27:51.000Z",
+        "description": "birthday：2010.1.11｜INFP｜焦虑型依恋｜百合｜深柜｜hrt：2026.7.1｜Hi Story｜｜chemistry｜P🐍战犯｜Minecraft｜社交障碍  中重度抑郁 中度焦虑｜❤️来自你们｜\n可以叫我米嘉（我过去的名与未来的名）",
+        "id": "2107386235077685248",
+        "is_identity_verified": false,
+        "location": "春风得意马蹄疾，一日看尽长安花",
+        "most_recent_tweet_id": "2109595592917999965",
+        "name": "禾舀🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107386235077685248/1791299054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107392975332687872/TalqeLmM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 11,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "KillDie002ricee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

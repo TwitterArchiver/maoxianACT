@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2116482413266395478",
+    "created_at": "2026-10-31T10:48:24.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:48:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116482413266395478"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/emovooooo9178/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/emovooooo9178/status/2116397823868768649",
+          "start": 24,
+          "url": "https://t.co/raygbMpaZf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116482413266395478",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116397823868768649",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "为什么要自证啊，你没有错啊，而且我们抓的是雪啊 https://t.co/raygbMpaZf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116397793300586497",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV70lHEaIAEn34h.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116397793275518976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV70lG-boAAqEeF.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2116482413266395478",
+        "created_at": "2026-10-31T10:48:24.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:48:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116482413266395478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/emovooooo9178/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/emovooooo9178/status/2116397823868768649",
+              "start": 24,
+              "url": "https://t.co/raygbMpaZf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116482413266395478",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116397823868768649",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为什么要自证啊，你没有错啊，而且我们抓的是雪啊 https://t.co/raygbMpaZf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116397793300586497",
+            "3_2116397793275518976"
+          ]
+        },
+        "author_id": "2110026710116950016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116397823868768649",
+        "created_at": "2026-10-31T05:12:16.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:12:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116397823868768649"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5eNRKHDtMM",
+              "end": 78,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2116397823868768649/photo/1",
+              "media_key": "3_2116397793300586497",
+              "start": 55,
+              "url": "https://t.co/5eNRKHDtMM"
+            },
+            {
+              "display_url": "pic.x.com/5eNRKHDtMM",
+              "end": 78,
+              "expanded_url": "https://x.com/Emovooooo9178/status/2116397823868768649/photo/1",
+              "media_key": "3_2116397793275518976",
+              "start": 55,
+              "url": "https://t.co/5eNRKHDtMM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116397823868768649",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116397793300586497"
+          },
+          {
+            "media_key": "3_2116397793275518976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 342,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "？什麼叫我報警抓自己你們腦子沒有嗎，我說了只要我沒有攝政我進不去ok？進去了頂多一天就會自己把我放出來ok？ https://t.co/5eNRKHDtMM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 117,
+                "start": 106,
+                "username": "moningmeng"
+              },
+              {
+                "end": 131,
+                "start": 120,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 143,
+                "start": 134,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2116482413266395478",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 87,
+          "like_count": 1025,
+          "listed_count": 4,
+          "media_count": 248,
+          "tweet_count": 1473
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "恋爱🚪520，正常🚪52，互fo私聊我，过门私信发口令红包，同类免费过门！",
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116458589569294542",
+        "name": "Emo🏳️‍⚧️🍥（跨圈黑产低手",
+        "pinned_tweet_id": "2110985464945811690",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1791904795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515,
+          "following_count": 514,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 64,
+          "tweet_count": 424
+        },
+        "url": "",
+        "username": "Emovooooo9178",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

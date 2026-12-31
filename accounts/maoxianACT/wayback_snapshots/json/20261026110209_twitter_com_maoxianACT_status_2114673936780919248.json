@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2114673936780919248",
+    "created_at": "2026-10-26T11:02:09.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T12:02:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114673936780919248"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chinamilbugle/…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/chinamilbugle/status/2114532374402990358",
+          "start": 13,
+          "url": "https://t.co/HFpP84U61O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114673936780919248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114532374402990358",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我这个号还没被你b唉居然 https://t.co/HFpP84U61O"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2114673936780919248",
+        "created_at": "2026-10-26T11:02:09.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:02:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114673936780919248"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chinamilbugle/…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/chinamilbugle/status/2114532374402990358",
+              "start": 13,
+              "url": "https://t.co/HFpP84U61O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114673936780919248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114532374402990358",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我这个号还没被你b唉居然 https://t.co/HFpP84U61O"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1831519924352905216",
+        "conversation_id": "2114359505760960984",
+        "created_at": "2026-10-26T01:39:38.000Z",
+        "display_text_range": [
+          13,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:39:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114532374402990358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "146747651",
+              "start": 0,
+              "username": "mksanalytiq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114532374402990358",
+        "in_reply_to_user_id": "146747651",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 88362,
+          "like_count": 601,
+          "quote_count": 2,
+          "reply_count": 33,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114359505760960984",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mksanalytiq The Chinese PLA soldiers are heroes!  Never, ever forget!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2114673936780919248",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1305,
+          "following_count": 90,
+          "like_count": 975,
+          "listed_count": 4,
+          "media_count": 242,
+          "tweet_count": 1392
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-05T02:37:20.000Z",
+        "description": "中国军号：Official press account of China's armed forces, delivering authoritative updates on Chinese military missions and defense development.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "eng.chinamil.com.cn",
+                "end": 23,
+                "expanded_url": "http://eng.chinamil.com.cn/",
+                "start": 0,
+                "url": "https://t.co/rvsGOFKYoo"
+              }
+            ]
+          }
+        },
+        "id": "1831519924352905216",
+        "is_identity_verified": false,
+        "location": "Beijing，China",
+        "most_recent_tweet_id": "2114543328834515370",
+        "name": "China Military Bugle",
+        "pinned_tweet_id": "2114198171727618427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1831519924352905216/1755854243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958837000695685122/woXUiDZG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115016,
+          "following_count": 325,
+          "like_count": 3550,
+          "listed_count": 411,
+          "media_count": 3319,
+          "tweet_count": 4911
+        },
+        "url": "https://t.co/rvsGOFKYoo",
+        "username": "ChinaMilBugle",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-22T06:52:10.000Z",
+        "description": "Building for the future. Rooted in Bharat. 🇮🇳\nFounder — MKS AnalytIQ | AI • SaaS • Tech\nPolitics • Culture • Society • विचार\n🔗 https://t.co/hxhwCJHKh7",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "MKSAnalytIQ.in",
+                "end": 150,
+                "expanded_url": "http://MKSAnalytIQ.in",
+                "start": 127,
+                "url": "https://t.co/hxhwCJHKh7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mksanalytiq.in",
+                "end": 23,
+                "expanded_url": "https://mksanalytiq.in",
+                "start": 0,
+                "url": "https://t.co/7y9G196NIN"
+              }
+            ]
+          }
+        },
+        "id": "146747651",
+        "is_identity_verified": true,
+        "location": "New Delhi, India",
+        "most_recent_tweet_id": "2114654782485053839",
+        "name": "Manoj Singh",
+        "pinned_tweet_id": "2114359505760960984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/146747651/1790917787",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1579046389991886848/qZ3wkqcZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79548,
+          "following_count": 24485,
+          "like_count": 64538,
+          "listed_count": 55,
+          "media_count": 26011,
+          "tweet_count": 105615
+        },
+        "url": "https://t.co/7y9G196NIN",
+        "username": "mksanalytiq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

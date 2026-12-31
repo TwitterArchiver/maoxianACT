@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2119972821191565753",
+    "created_at": "2026-11-10T01:58:41.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T02:58:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119972985251795434"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119972985251795434",
+    "in_reply_to_user_id": "2029061443568713731",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119972821191565753",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "再a(x+b/2a)^2=b^2-4ac/4a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2364,
+        "media_key": "3_2119972812354195456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuoCm3bkAAI4O1.jpg",
+        "width": 2268
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2119972821191565753",
+        "created_at": "2026-11-10T01:58:41.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:58:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119972985251795434"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119972985251795434",
+        "in_reply_to_user_id": "2029061443568713731",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119972821191565753",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "再a(x+b/2a)^2=b^2-4ac/4a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119972812354195456"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "conversation_id": "2119972821191565753",
+        "created_at": "2026-11-10T01:58:02.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:58:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119972821191565753"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b6BAMJwxwn",
+              "end": 28,
+              "expanded_url": "https://x.com/maoxianACT/status/2119972821191565753/photo/1",
+              "media_key": "3_2119972812354195456",
+              "start": 5,
+              "url": "https://t.co/b6BAMJwxwn"
+            },
+            {
+              "display_url": "x.com/maoxianact/sta…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/maoxianact/status/2119812142539149492",
+              "start": 29,
+              "url": "https://t.co/7u3ATwYpce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119972821191565753",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119972812354195456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119812142539149492",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "我会推了 https://t.co/b6BAMJwxwn https://t.co/7u3ATwYpce"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 学习python中 | 🍥🤍進步主義者 | 繪畫 | 滴泪系 | 叫我富婆会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 高一生 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2119972985251795434",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2119464958035644437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1794149972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118601965139865601/2Fp0_4lQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1467,
+          "following_count": 79,
+          "like_count": 1084,
+          "listed_count": 4,
+          "media_count": 271,
+          "tweet_count": 1647
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

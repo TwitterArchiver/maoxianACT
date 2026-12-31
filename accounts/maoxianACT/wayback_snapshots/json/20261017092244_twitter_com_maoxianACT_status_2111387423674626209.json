@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2111047135554830520",
+    "created_at": "2026-10-17T09:22:44.000Z",
+    "display_text_range": [
+      22,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:22:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111387423674626209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086703565448564736",
+          "start": 0,
+          "username": "You_Takashi"
+        },
+        {
+          "end": 21,
+          "id": "1239457591417171973",
+          "start": 13,
+          "username": "GFWfrog"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111387423674626209",
+    "in_reply_to_user_id": "2086703565448564736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111047135554830520",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@You_Takashi @GFWfrog 我在这个评论区看到了很多思想较为保守的人，不用理他们。摸摸姐姐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111047121688473600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvyLCBaMAA-sjz.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2111047135554830520",
+        "created_at": "2026-10-17T09:22:44.000Z",
+        "display_text_range": [
+          22,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:22:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111387423674626209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086703565448564736",
+              "start": 0,
+              "username": "You_Takashi"
+            },
+            {
+              "end": 21,
+              "id": "1239457591417171973",
+              "start": 13,
+              "username": "GFWfrog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111387423674626209",
+        "in_reply_to_user_id": "2086703565448564736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111047135554830520",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@You_Takashi @GFWfrog 我在这个评论区看到了很多思想较为保守的人，不用理他们。摸摸姐姐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111047121688473600"
+          ]
+        },
+        "author_id": "2086703565448564736",
+        "conversation_id": "2111047135554830520",
+        "created_at": "2026-10-16T10:50:33.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:50:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111047135554830520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9xltu1dnLY",
+              "end": 176,
+              "expanded_url": "https://x.com/You_Takashi/status/2111047135554830520/photo/1",
+              "media_key": "3_2111047121688473600",
+              "start": 153,
+              "url": "https://t.co/9xltu1dnLY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111047135554830520",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111047121688473600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "昆明市公安局呈贡分局：\n本人杨崇志（身份证号：530402200703371814，护照号：EK2196154）因曾在网络上发表涉及国家领导人的不当言论，受到你局处理，护照被收缴，并被采取出入境限制措施至 2027 年 1 月 15 日。依据《国务院关于出境入境的规定》第六条：“对依法决定不准出境人员， 决定机关应当按照规定及时通知移民管理机构执行， 并向当事人书面告知不准出境的事实、理由、依据和救济途径；有可能影响国家安全、刑事案件侦查等情形的，可以不告知当事人。 移民管理机构执行不准出境的决定时， 应当按照决定机关通知的内容告知当事人。”本人依法向你局提出要求，请于一个工作日内向本人书面告知不准出境的事实、理由、依据和救济途径，若拒绝告知，本人将依法起诉你局。\n特此告知"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 206,
+          "impression_count": 356283,
+          "like_count": 505,
+          "quote_count": 16,
+          "reply_count": 227,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "昆明市公安局呈贡分局：\n本人杨崇志（身份证号：530402200703371814，护照号：EK2196154）因曾在网络上发表涉及国家领导人的不当言论，受到你局处理，护照被收缴，并被采取出入境限制措施至 2027 年 1 月 15 日。依据《国务院关于出境入境的规定》第六条：“对依法决定不准出境人员， https://t.co/9xltu1dnLY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2111387423674626209",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1789187234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098629432894427136/JzYe6f7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1243,
+          "following_count": 89,
+          "like_count": 952,
+          "listed_count": 5,
+          "media_count": 230,
+          "tweet_count": 1316
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜二次HRT 26.10.13｜小证5张大证1张｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111380026985959630",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111102841704362314",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 738,
+          "following_count": 39,
+          "like_count": 1028,
+          "listed_count": 2,
+          "media_count": 48,
+          "tweet_count": 474
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-16T07:44:59.000Z",
+        "description": "赛博习近平🤖又名ChatXiPT/逗包AI👉https://t.co/hq2fAhMJLs\n\n欢迎私信 或 https://t.co/aVPvX0T16B 网页投稿🐸 邮箱：gfwfrog@gmail.com \n电报频道：https://t.co/Evu48wn45r",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/CyberXiJinPing",
+                "end": 45,
+                "expanded_url": "https://t.me/CyberXiJinPing",
+                "start": 22,
+                "url": "https://t.co/hq2fAhMJLs"
+              },
+              {
+                "display_url": "gfwbao.com",
+                "end": 77,
+                "expanded_url": "http://gfwbao.com",
+                "start": 54,
+                "url": "https://t.co/aVPvX0T16B"
+              },
+              {
+                "display_url": "t.me/XueXi_China",
+                "end": 134,
+                "expanded_url": "http://t.me/XueXi_China",
+                "start": 111,
+                "url": "https://t.co/Evu48wn45r"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GFWbao.com",
+                "end": 23,
+                "expanded_url": "http://GFWbao.com",
+                "start": 0,
+                "url": "https://t.co/B3cyU85Q3u"
+              }
+            ]
+          }
+        },
+        "id": "1239457591417171973",
+        "is_identity_verified": false,
+        "location": "墙国",
+        "most_recent_tweet_id": "2111382266031079882",
+        "name": "墙国蛙哈哈🐸",
+        "pinned_tweet_id": "2111073096161444084",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239457591417171973/1764695865",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050371764165767168/HypsUXGy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271060,
+          "following_count": 2614,
+          "like_count": 133884,
+          "listed_count": 948,
+          "media_count": 8070,
+          "tweet_count": 14998
+        },
+        "url": "https://t.co/B3cyU85Q3u",
+        "username": "GFWfrog",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

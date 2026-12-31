@@ -1,0 +1,539 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116858604833976320"
+      ],
+      "media_source_tweet_id": [
+        "2116858893389471934"
+      ]
+    },
+    "author_id": "2029061443568713731",
+    "conversation_id": "2116921957690273887",
+    "created_at": "2026-11-01T15:54:59.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:54:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116921957690273887"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1902568136450424832",
+          "start": 3,
+          "username": "aoim33"
+        },
+        {
+          "end": 65,
+          "id": "1165044876297134080",
+          "start": 53,
+          "username": "realNyarime"
+        },
+        {
+          "end": 83,
+          "id": "1918274202580467713",
+          "start": 68,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/m1MvP1ZAO2",
+          "end": 139,
+          "expanded_url": "https://x.com/aoim33/status/2116858893389471934/photo/1",
+          "media_key": "3_2116858604833976320",
+          "start": 116,
+          "url": "https://t.co/m1MvP1ZAO2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116921957690273887",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116858604833976320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116858893389471934",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aoim33: 我本不想说这件事，但是除了文章里写的这些人以外，我也是被忽悠的一个\n而这也是我和 @realNyarime 和 @CyberKanjousen 开始认识，并在后来走到一起的开始\n\n当时我用 Article… https://t.co/m1MvP1ZAO2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1400,
+        "media_key": "3_2116858604833976320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCXr3zbsAAou5Q.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116858604833976320"
+          ],
+          "media_source_tweet_id": [
+            "2116858893389471934"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "conversation_id": "2116921957690273887",
+        "created_at": "2026-11-01T15:54:59.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:54:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116921957690273887"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1902568136450424832",
+              "start": 3,
+              "username": "aoim33"
+            },
+            {
+              "end": 65,
+              "id": "1165044876297134080",
+              "start": 53,
+              "username": "realNyarime"
+            },
+            {
+              "end": 83,
+              "id": "1918274202580467713",
+              "start": 68,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m1MvP1ZAO2",
+              "end": 139,
+              "expanded_url": "https://x.com/aoim33/status/2116858893389471934/photo/1",
+              "media_key": "3_2116858604833976320",
+              "start": 116,
+              "url": "https://t.co/m1MvP1ZAO2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116921957690273887",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116858604833976320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116858893389471934",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aoim33: 我本不想说这件事，但是除了文章里写的这些人以外，我也是被忽悠的一个\n而这也是我和 @realNyarime 和 @CyberKanjousen 开始认识，并在后来走到一起的开始\n\n当时我用 Article… https://t.co/m1MvP1ZAO2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116858604833976320"
+          ]
+        },
+        "author_id": "1902568136450424832",
+        "conversation_id": "2116858893389471934",
+        "created_at": "2026-11-01T11:44:24.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:43:17.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116858612614299902",
+          "2116858893389471934"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 53,
+              "id": "1165044876297134080",
+              "start": 41,
+              "username": "realNyarime"
+            },
+            {
+              "end": 71,
+              "id": "1918274202580467713",
+              "start": 56,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m1MvP1ZAO2",
+              "end": 126,
+              "expanded_url": "https://x.com/aoim33/status/2116858893389471934/photo/1",
+              "media_key": "3_2116858604833976320",
+              "start": 103,
+              "url": "https://t.co/m1MvP1ZAO2"
+            },
+            {
+              "display_url": "x.com/alinsees/statu…",
+              "end": 150,
+              "expanded_url": "https://twitter.com/alinsees/status/2116319434981720480",
+              "start": 127,
+              "url": "https://t.co/qOEcO0hRnQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116858893389471934",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116858604833976320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 53,
+                "id": "1165044876297134080",
+                "start": 41,
+                "username": "realNyarime"
+              },
+              {
+                "end": 71,
+                "id": "1918274202580467713",
+                "start": 56,
+                "username": "CyberKanjousen"
+              },
+              {
+                "end": 458,
+                "id": "1918274202580467713",
+                "start": 443,
+                "username": "CyberKanjousen"
+              }
+            ]
+          },
+          "text": "我本不想说这件事，但是除了文章里写的这些人以外，我也是被忽悠的一个\n而这也是我和 @realNyarime 和 @CyberKanjousen 开始认识，并在后来走到一起的开始\n\n当时我用 Article 功能发布了一系列关于跨境金融的相关文章，好心转到群聊中之后非但没有被按照之前所说的那样转载，反而被抄袭，洗稿而重新发布\n另外，蜗牛哥也在未经允许的情况下直接不标示来源转载了群聊截图（而且也是我首先发布在推特上的）\n后来我也没闲着，没有任何吵闹，而是直接整理我所有的被抄袭洗稿的推文以及那张聊天截图向推特发起了 DMCA \n处置非常快：前后经历了不到十分钟，所有内容全被 take down 了\n但是到了后来，我发现我的账号浏览量数据异常地差，转过头一看，很多群内的人都把我屏蔽了\n我也不知道我被说了什么，我也不关心这一点，至少他把我的入群费退还给我了，还冠冕堂皇地说让我多多历练什么的\n后来 Stanley 给我打来电话，说我败坏名声，主动挑衅，他代表社群强行要求我删除内容，和 @CyberKanjousen 一起向他赔礼道歉，更重要的是，他要求我不删除他的微信好友，说什么纯粹是为了社群合法监督需要\n\n我当然没惯着他：摘下耳机让他自己独自嘶吼，然后挂掉电话之后删除了他\n\n后来我就没再管他们的事情，直到昨天\n\n我只是觉得很庆幸：恶人自有恶人磨这件事终于应验了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2572,
+          "like_count": 20,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116319434981720480",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我本不想说这件事，但是除了文章里写的这些人以外，我也是被忽悠的一个\n而这也是我和 @realNyarime 和 @CyberKanjousen 开始认识，并在后来走到一起的开始\n\n当时我用 Article https://t.co/m1MvP1ZAO2 https://t.co/qOEcO0hRnQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2116921957690273887",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 88,
+          "like_count": 1027,
+          "listed_count": 4,
+          "media_count": 249,
+          "tweet_count": 1480
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-20T03:49:39.000Z",
+        "description": "🧊 / 打音游但不混圈 / @supernovaArcaea / 和我聊天: aoimsmi@outlook.com / 高中学段教师 / 雀魂 maimai arcaea 新手 / 🇬🇧 🇯🇵 / tg 频道 ⬇️ / 另一个我 @aoim31",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 14,
+                "username": "supernovaArcaea"
+              },
+              {
+                "end": 123,
+                "start": 116,
+                "username": "aoim31"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/aoinohanaya",
+                "end": 23,
+                "expanded_url": "https://telegram.me/aoinohanaya",
+                "start": 0,
+                "url": "https://t.co/cIk53ics5B"
+              }
+            ]
+          }
+        },
+        "id": "1902568136450424832",
+        "is_identity_verified": true,
+        "location": "杭州 / 温州 / 上海",
+        "most_recent_tweet_id": "2116920694009393457",
+        "name": "Aoi M",
+        "pinned_tweet_id": "2067301620720030139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902568136450424832/1792763350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113628750877528064/V_ewJ9nY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7500,
+          "following_count": 3514,
+          "like_count": 73393,
+          "listed_count": 24,
+          "media_count": 4808,
+          "tweet_count": 18014
+        },
+        "url": "https://t.co/cIk53ics5B",
+        "username": "aoim33",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2078902183391641601/1KanNUZG_bigger.jpg",
+          "description": "GM Wallet",
+          "url": "https://twitter.com/GMWallet",
+          "user_id": [
+            "11768102"
+          ]
+        },
+        "created_at": "2019-08-23T23:35:25.000Z",
+        "description": "乃月希, aka Nyarime｜Founder of Naixi Networks｜Developer｜Photographer｜可以叫我希酱｜玩eSIM上奶昔论坛｜zh-cn/en｜❤️ @realYingxi｜Views are my own.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 96,
+                "username": "realYingxi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "naixi.net",
+                "end": 23,
+                "expanded_url": "https://naixi.net",
+                "start": 0,
+                "url": "https://t.co/Gp1bHdXykZ"
+              }
+            ]
+          }
+        },
+        "id": "1165044876297134080",
+        "is_identity_verified": true,
+        "location": "Xiamen, Fujian, PR. China",
+        "most_recent_tweet_id": "2116860561023758725",
+        "name": "奶昔🥤",
+        "pinned_tweet_id": "2116788552667365499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1165044876297134080/1774534874",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100861677411647488/qLK34Cve_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53374,
+          "following_count": 702,
+          "like_count": 25044,
+          "listed_count": 243,
+          "media_count": 3536,
+          "tweet_count": 21002
+        },
+        "url": "https://t.co/Gp1bHdXykZ",
+        "username": "realNyarime",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2116910456682226066",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24595,
+          "following_count": 910,
+          "like_count": 38793,
+          "listed_count": 37,
+          "media_count": 3889,
+          "tweet_count": 15560
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

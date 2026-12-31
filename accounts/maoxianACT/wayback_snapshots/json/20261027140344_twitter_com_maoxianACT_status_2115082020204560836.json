@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2115082020204560836",
+    "created_at": "2026-10-27T14:03:44.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T15:03:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115082020204560836"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1843201902550634496",
+          "start": 3,
+          "username": "LwrDHYyuxR22499"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115082020204560836",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115078938615828985",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LwrDHYyuxR22499: 大家好，我是yaming，牧鸢(王宇航)的爱人，现受王宇航本人的委托代理此账号，有人也许还记得我，原本不想过早的公开牧鸢最近遭遇的状况，但近期观察到已有人私自泄露消息，代表他去发布一些内容引起了恐慌，故在此做一个简单的情况说明和声明…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2115082020204560836",
+        "created_at": "2026-10-27T14:03:44.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:03:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115082020204560836"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1843201902550634496",
+              "start": 3,
+              "username": "LwrDHYyuxR22499"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115082020204560836",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115078938615828985",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LwrDHYyuxR22499: 大家好，我是yaming，牧鸢(王宇航)的爱人，现受王宇航本人的委托代理此账号，有人也许还记得我，原本不想过早的公开牧鸢最近遭遇的状况，但近期观察到已有人私自泄露消息，代表他去发布一些内容引起了恐慌，故在此做一个简单的情况说明和声明…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1843201902550634496",
+        "conversation_id": "2115078938615828985",
+        "created_at": "2026-10-27T13:51:29.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:49:35.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115078457608585544",
+          "2115078938615828985"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115078938615828985",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "大家好，我是yaming，牧鸢(王宇航)的爱人，现受王宇航本人的委托代理此账号，有人也许还记得我，原本不想过早的公开牧鸢最近遭遇的状况，但近期观察到已有人私自泄露消息，代表他去发布一些内容引起了恐慌，故在此做一个简单的情况说明和声明\n牧鸢本人现因，一名疑似教官的人故意挑衅动手攻击他，他还手致对方轻伤而被刑拘，对方身份目的等具体内幕待查实核证，牧鸢最终是否会被定罪也还在走程序。如果后续有新的进展或需要帮助均会在此账号更新。\n任何其他声称“内部人员”“小道消息”“牧鸢的朋友”等发布与此案相关信息的，未得到本账号证实的，请勿相信!\n本人因之前被网暴而退网，故而不会经常看消息，也不会用此账号频繁更新，望理解!"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 591,
+          "like_count": 48,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "大家好，我是yaming，牧鸢(王宇航)的爱人，现受王宇航本人的委托代理此账号，有人也许还记得我，原本不想过早的公开牧鸢最近遭遇的状况，但近期观察到已有人私自泄露消息，代表他去发布一些内容引起了恐慌，故在此做一个简单的情况说明和声明"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2115082020204560836",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1313,
+          "following_count": 90,
+          "like_count": 991,
+          "listed_count": 4,
+          "media_count": 246,
+          "tweet_count": 1408
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-07T08:09:22.000Z",
+        "description": "一名独立调查人，反扭转救援信息战主力、体系化反扭设计者，反邪教，反家暴\n曾受邀BBC Eye联合调查曝光违规机构，个案不定期登刊央视、东方卫视、中华网、半月谈以及各大新闻媒体。\n斩获2026年度新闻界🥇卓越奖\n最大的愿望是中国老百姓都能过上好日子",
+        "id": "1843201902550634496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115081592549023808",
+        "name": "牧鸢",
+        "pinned_tweet_id": "1999309621845254386",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843201902550634496/1728288725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079781229529022464/zTPOeSt6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7662,
+          "following_count": 3388,
+          "like_count": 4923,
+          "listed_count": 19,
+          "media_count": 607,
+          "tweet_count": 4158
+        },
+        "url": "",
+        "username": "LwrDHYyuxR22499",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

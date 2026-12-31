@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2116712471197274122",
+    "created_at": "2026-11-01T02:02:34.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T03:02:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116712471197274122"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dungeon_lab_to…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/dungeon_lab_toy/status/2116560025846165545",
+          "start": 11,
+          "url": "https://t.co/bgb3hKJRSF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116712471197274122",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116560025846165545",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "卧槽8000还能爽玩 https://t.co/bgb3hKJRSF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116560013837950976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-IHlqbYAAxEs_.jpg",
+        "width": 1834
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2116712471197274122",
+        "created_at": "2026-11-01T02:02:34.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T03:02:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116712471197274122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dungeon_lab_to…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/dungeon_lab_toy/status/2116560025846165545",
+              "start": 11,
+              "url": "https://t.co/bgb3hKJRSF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116712471197274122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116560025846165545",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "卧槽8000还能爽玩 https://t.co/bgb3hKJRSF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116560013837950976"
+          ]
+        },
+        "author_id": "866092386694217728",
+        "conversation_id": "2116560025846165545",
+        "created_at": "2026-10-31T15:56:48.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:56:00.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116559823450030223",
+          "2116560025846165545"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jSd6NrpX1T",
+              "end": 48,
+              "expanded_url": "https://x.com/dungeon_lab_toy/status/2116560025846165545/photo/1",
+              "media_key": "3_2116560013837950976",
+              "start": 25,
+              "url": "https://t.co/jSd6NrpX1T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116560025846165545",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116560013837950976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 31584,
+          "like_count": 195,
+          "quote_count": 5,
+          "reply_count": 28,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "招人啦！我们在寻找一位老色批运营【玩法教程专员】 https://t.co/jSd6NrpX1T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2116712471197274122",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1351,
+          "following_count": 88,
+          "like_count": 1024,
+          "listed_count": 4,
+          "media_count": 248,
+          "tweet_count": 1475
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-05-21T00:44:51.000Z",
+        "description": "Realise your wildest fantasies \nContact Email：service@dungeon-lab.com\nDiscord ID:dglab",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dungeon-lab.com",
+                "end": 23,
+                "expanded_url": "http://dungeon-lab.com",
+                "start": 0,
+                "url": "https://t.co/iTHP4GDTo1"
+              }
+            ]
+          }
+        },
+        "id": "866092386694217728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116632999496425698",
+        "name": "DG-LAB 地牢实验室",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/866092386694217728/1755671590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1271694986044518403/z3pTfOsh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33214,
+          "following_count": 166,
+          "like_count": 605,
+          "listed_count": 45,
+          "media_count": 66,
+          "tweet_count": 671
+        },
+        "url": "https://t.co/iTHP4GDTo1",
+        "username": "dungeon_lab_toy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

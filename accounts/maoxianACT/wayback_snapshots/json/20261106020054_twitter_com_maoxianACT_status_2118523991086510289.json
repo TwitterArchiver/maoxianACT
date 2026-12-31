@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2118523991086510289",
+    "created_at": "2026-11-06T02:00:54.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T03:00:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118523991086510289"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/omarchy/status…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/omarchy/status/2118216477623067099",
+          "start": 10,
+          "url": "https://t.co/S4TWUeNnBU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118523991086510289",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118216477623067099",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "第一眼以为是麻将桌 https://t.co/S4TWUeNnBU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2118216294810132480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVqf1GaIAAVyWZ.jpg",
+        "width": 4096
+      },
+      {
+        "height": 847,
+        "media_key": "3_2118216314523402240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVqg-iawAA52dV.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2118216343166271488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVqipPaQAA4n7C.jpg",
+        "width": 1600
+      },
+      {
+        "height": 891,
+        "media_key": "3_2118216384031432705",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVqlBebIAEZqtD.png",
+        "width": 1637
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2118523991086510289",
+        "created_at": "2026-11-06T02:00:54.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:00:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118523991086510289"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/omarchy/status…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/omarchy/status/2118216477623067099",
+              "start": 10,
+              "url": "https://t.co/S4TWUeNnBU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118523991086510289",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118216477623067099",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "第一眼以为是麻将桌 https://t.co/S4TWUeNnBU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118216294810132480",
+            "3_2118216314523402240",
+            "3_2118216343166271488",
+            "3_2118216384031432705"
+          ]
+        },
+        "author_id": "2108454467309883392",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118216477623067099",
+        "created_at": "2026-11-05T05:38:57.000Z",
+        "display_text_range": [
+          0,
+          194
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:38:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118216477623067099"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Omarchy 4.5 (aka Quattro RS!) is the first big feature release since Quattro, and it’s a whopper: over 740 pull requests merged from more than 180 contributors in just twelve weeks. It now offers a traditional desktop…",
+              "display_url": "omarchy.org/news/2026/11/o…",
+              "end": 194,
+              "expanded_url": "https://omarchy.org/news/2026/11/omarchy-4-5/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2118216523156439040/NzlWNCC0?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2118216523156439040/NzlWNCC0?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 171,
+              "status": 200,
+              "title": "Omarchy 4.5 floats, speaks 50 languages, and runs on your Mac - Omarchy News",
+              "unwound_url": "https://omarchy.org/news/2026/11/omarchy-4-5/",
+              "url": "https://t.co/lYxY1zFxAM"
+            },
+            {
+              "display_url": "pic.x.com/8ssoSxi8Ra",
+              "end": 218,
+              "expanded_url": "https://x.com/omarchy/status/2118216477623067099/photo/1",
+              "media_key": "3_2118216294810132480",
+              "start": 195,
+              "url": "https://t.co/8ssoSxi8Ra"
+            },
+            {
+              "display_url": "pic.x.com/8ssoSxi8Ra",
+              "end": 218,
+              "expanded_url": "https://x.com/omarchy/status/2118216477623067099/photo/1",
+              "media_key": "3_2118216314523402240",
+              "start": 195,
+              "url": "https://t.co/8ssoSxi8Ra"
+            },
+            {
+              "display_url": "pic.x.com/8ssoSxi8Ra",
+              "end": 218,
+              "expanded_url": "https://x.com/omarchy/status/2118216477623067099/photo/1",
+              "media_key": "3_2118216343166271488",
+              "start": 195,
+              "url": "https://t.co/8ssoSxi8Ra"
+            },
+            {
+              "display_url": "pic.x.com/8ssoSxi8Ra",
+              "end": 218,
+              "expanded_url": "https://x.com/omarchy/status/2118216477623067099/photo/1",
+              "media_key": "3_2118216384031432705",
+              "start": 195,
+              "url": "https://t.co/8ssoSxi8Ra"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118216477623067099",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118216294810132480"
+          },
+          {
+            "media_key": "3_2118216314523402240"
+          },
+          {
+            "media_key": "3_2118216343166271488"
+          },
+          {
+            "media_key": "3_2118216384031432705"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 637,
+          "impression_count": 258272,
+          "like_count": 3805,
+          "quote_count": 146,
+          "reply_count": 188,
+          "retweet_count": 371
+        },
+        "reply_settings": "everyone",
+        "text": "Omarchy 4.5 is finally here! Traditional desktop mode, M1/M2/M3/Neo compatibility, 50 languages, 7-second installs, and a million other features, fixes, and improvements. https://t.co/lYxY1zFxAM https://t.co/8ssoSxi8Ra"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2118523991086510289",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1793893381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1379,
+          "following_count": 90,
+          "like_count": 1051,
+          "listed_count": 4,
+          "media_count": 257,
+          "tweet_count": 1541
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T07:10:03.000Z",
+        "description": "Beautiful, fun & agentic Linux by DHH",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "omarchy.org",
+                "end": 23,
+                "expanded_url": "https://omarchy.org",
+                "start": 0,
+                "url": "https://t.co/MFVMmKNyUx"
+              }
+            ]
+          }
+        },
+        "id": "2108454467309883392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118431055204188494",
+        "name": "Omarchy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108454467309883392/1791530270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108456887481954304/nkYp7I6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43822,
+          "following_count": 54,
+          "like_count": 49,
+          "listed_count": 169,
+          "media_count": 13,
+          "tweet_count": 31
+        },
+        "url": "https://t.co/MFVMmKNyUx",
+        "username": "omarchy",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

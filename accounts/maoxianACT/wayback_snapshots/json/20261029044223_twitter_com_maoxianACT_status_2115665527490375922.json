@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2115665527490375922",
+    "created_at": "2026-10-29T04:42:23.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T05:42:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115665527490375922"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 24,
+          "id": "1645828092953231371",
+          "start": 13,
+          "username": "Snow_Xue_3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115665527490375922",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我关注并线下与傻逼雪见面了@Snow_Xue_3 \n就那个说普瑞巴林的，哦哦牛逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2115665527490375922",
+        "created_at": "2026-10-29T04:42:23.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T05:42:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115665527490375922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 24,
+              "id": "1645828092953231371",
+              "start": 13,
+              "username": "Snow_Xue_3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115665527490375922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我关注并线下与傻逼雪见面了@Snow_Xue_3 \n就那个说普瑞巴林的，哦哦牛逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2115665527490375922",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1327,
+          "following_count": 89,
+          "like_count": 1014,
+          "listed_count": 4,
+          "media_count": 246,
+          "tweet_count": 1428
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-11T16:36:24.000Z",
+        "description": "✝️普瑞巴林重度依赖✝️ \n推友巡回中，私信互fo喵\n 普通的上海入 | Oder | 长发男（mtf？）| 超级大s | 战绩：三刷抢救室 | 持证含糖 | hrt2025.11 🍥 | 生产日期 2010.3.16 | 家暴党 | 平时发点日常 | 姐姐 @vokleer",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 138,
+                "start": 130,
+                "username": "vokleer"
+              }
+            ]
+          }
+        },
+        "id": "1645828092953231371",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115644722404561401",
+        "name": "雪🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1645828092953231371/1793002725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114631812731555840/kbtltqtS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 43,
+          "like_count": 179,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "Snow_Xue_3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

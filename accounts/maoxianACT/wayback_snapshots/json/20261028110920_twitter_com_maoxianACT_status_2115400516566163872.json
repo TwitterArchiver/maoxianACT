@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2115400516566163872",
+    "created_at": "2026-10-28T11:09:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T12:09:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115400516566163872"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1362636470079528967",
+          "start": 3,
+          "username": "Sizhe_bitcat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115400516566163872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 349
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115004068934590574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sizhe_bitcat: 为什么中国人可以说斯大林是独裁者？\n\n为什么中国人可以说罗斯福是独裁者？\n\n为什么中国人可以说希特勒是独裁者？\n\n为什么中国人可以说金日成是独裁者？\n\n为什么中国人可以说丘吉尔是独裁者？\n\n为什么中国人可以说拿破仑是独裁者？\n\n为什么外国人不…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2115400516566163872",
+        "created_at": "2026-10-28T11:09:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T12:09:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115400516566163872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1362636470079528967",
+              "start": 3,
+              "username": "Sizhe_bitcat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115400516566163872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 349
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115004068934590574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sizhe_bitcat: 为什么中国人可以说斯大林是独裁者？\n\n为什么中国人可以说罗斯福是独裁者？\n\n为什么中国人可以说希特勒是独裁者？\n\n为什么中国人可以说金日成是独裁者？\n\n为什么中国人可以说丘吉尔是独裁者？\n\n为什么中国人可以说拿破仑是独裁者？\n\n为什么外国人不…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1362636470079528967",
+        "conversation_id": "2115004068934590574",
+        "created_at": "2026-10-27T08:53:59.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:53:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115004068934590574"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115004068934590574",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "为什么中国人可以说斯大林是独裁者？\n\n为什么中国人可以说罗斯福是独裁者？\n\n为什么中国人可以说希特勒是独裁者？\n\n为什么中国人可以说金日成是独裁者？\n\n为什么中国人可以说丘吉尔是独裁者？\n\n为什么中国人可以说拿破仑是独裁者？\n\n为什么外国人不能说毛泽东是独裁者？\n\n为什么中国人不能说毛泽东是独裁者？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 413,
+          "impression_count": 782871,
+          "like_count": 6438,
+          "quote_count": 38,
+          "reply_count": 1196,
+          "retweet_count": 349
+        },
+        "reply_settings": "everyone",
+        "text": "为什么中国人可以说斯大林是独裁者？\n\n为什么中国人可以说罗斯福是独裁者？\n\n为什么中国人可以说希特勒是独裁者？\n\n为什么中国人可以说金日成是独裁者？\n\n为什么中国人可以说丘吉尔是独裁者？\n\n为什么中国人可以说拿破仑是独裁者？\n\n为什么外国人不能说毛泽东是独裁者？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2115400516566163872",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1324,
+          "following_count": 90,
+          "like_count": 1002,
+          "listed_count": 4,
+          "media_count": 246,
+          "tweet_count": 1416
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-19T05:33:57.000Z",
+        "description": "Web3 冒险家、社会观察家、gamefi 资深玩家，曾经几万爆赚A8,后退圈投资实体基本归零，回归web3再次起航。慢即是快、永不放弃。",
+        "id": "1362636470079528967",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115400489814880272",
+        "name": "Sizhe思哲",
+        "pinned_tweet_id": "2009377102483853471",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1362636470079528967/1758919673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971676890487496704/LrPYG7lH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73832,
+          "following_count": 18890,
+          "like_count": 30782,
+          "listed_count": 132,
+          "media_count": 639,
+          "tweet_count": 26710
+        },
+        "url": "",
+        "username": "Sizhe_bitcat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

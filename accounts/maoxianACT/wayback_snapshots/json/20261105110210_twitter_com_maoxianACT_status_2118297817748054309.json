@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2118297817748054309",
+    "created_at": "2026-11-05T11:02:10.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:02:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118297817748054309"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cyronanno/stat…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/cyronanno/status/2118275171186516266",
+          "start": 7,
+          "url": "https://t.co/lkwVsd1afB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118297817748054309",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118275171186516266",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "他就是个红米 https://t.co/lkwVsd1afB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2118275162248474624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWgCXZacAAFoWN.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2118297817748054309",
+        "created_at": "2026-11-05T11:02:10.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118297817748054309"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cyronanno/stat…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/cyronanno/status/2118275171186516266",
+              "start": 7,
+              "url": "https://t.co/lkwVsd1afB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118297817748054309",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118275171186516266",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "他就是个红米 https://t.co/lkwVsd1afB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118275162248474624"
+          ]
+        },
+        "author_id": "1426015810472972298",
+        "conversation_id": "2118275171186516266",
+        "created_at": "2026-11-05T09:32:11.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:32:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118275171186516266"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nZXzkcQfgD",
+              "end": 74,
+              "expanded_url": "https://x.com/CyronANNO/status/2118275171186516266/photo/1",
+              "media_key": "3_2118275162248474624",
+              "start": 51,
+              "url": "https://t.co/nZXzkcQfgD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118275171186516266",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118275162248474624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1139,
+          "like_count": 16,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这东西有说法不，感觉就是个带NFC的手机，是不是可以交给Claude破一下壳？鱼上面一台也就大几十🤔 https://t.co/nZXzkcQfgD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2118297817748054309",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 90,
+          "like_count": 1048,
+          "listed_count": 4,
+          "media_count": 251,
+          "tweet_count": 1513
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-13T03:00:52.000Z",
+        "description": "雑多 | 撮影 | ナチョ､フブキ推し | *Luna | ガジェット | 音ゲー | チュウマイ |\nFF⇄DM | サブ @cyron_anno | CN EN JP KR\nAI replies  NG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 63,
+                "username": "cyron_anno"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cyronanno.com",
+                "end": 23,
+                "expanded_url": "http://cyronanno.com",
+                "start": 0,
+                "url": "https://t.co/axEq4Z6Mc1"
+              }
+            ]
+          }
+        },
+        "id": "1426015810472972298",
+        "is_identity_verified": false,
+        "location": "Soochow",
+        "most_recent_tweet_id": "2118289840987066704",
+        "name": "￴ アノ✿⁧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1426015810472972298/1792244135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078180183266504704/nIRBXx5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2723,
+          "following_count": 924,
+          "like_count": 235644,
+          "listed_count": 0,
+          "media_count": 6099,
+          "tweet_count": 24526
+        },
+        "url": "https://t.co/axEq4Z6Mc1",
+        "username": "CyronANNO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

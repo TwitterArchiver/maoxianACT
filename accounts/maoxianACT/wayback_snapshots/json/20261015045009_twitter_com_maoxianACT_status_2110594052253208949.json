@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2110593495375454608",
+    "created_at": "2026-10-15T04:50:09.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T05:50:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110594052253208949"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2110594052253208949",
+    "in_reply_to_user_id": "2029061443568713731",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110593495375454608",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "劳逸结合不是必须双休啊，你这思想不也是被定死了吗。什么叫劳逸结合你说出来啊，不是双休你就急，我都不急你急什么"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 855,
+        "media_key": "3_2110593192739713025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpVU46bsAEpai7.jpg",
+        "width": 1160
+      },
+      {
+        "height": 1008,
+        "media_key": "3_2110593228512915456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUpVW-LbcAA9gWm.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2110593495375454608",
+        "created_at": "2026-10-15T04:50:09.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:50:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110594052253208949"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110594052253208949",
+        "in_reply_to_user_id": "2029061443568713731",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110593495375454608",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "劳逸结合不是必须双休啊，你这思想不也是被定死了吗。什么叫劳逸结合你说出来啊，不是双休你就急，我都不急你急什么"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110593192739713025",
+            "3_2110593228512915456"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "conversation_id": "2110593495375454608",
+        "created_at": "2026-10-15T04:47:56.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:47:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110593495375454608"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DPEkFD2kzV",
+              "end": 103,
+              "expanded_url": "https://x.com/maoxianACT/status/2110593495375454608/photo/1",
+              "media_key": "3_2110593192739713025",
+              "start": 80,
+              "url": "https://t.co/DPEkFD2kzV"
+            },
+            {
+              "display_url": "pic.x.com/DPEkFD2kzV",
+              "end": 103,
+              "expanded_url": "https://x.com/maoxianACT/status/2110593495375454608/photo/1",
+              "media_key": "3_2110593228512915456",
+              "start": 80,
+              "url": "https://t.co/DPEkFD2kzV"
+            },
+            {
+              "display_url": "x.com/maoxianACT/sta…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/maoxianACT/status/2110238039486374141",
+              "start": 104,
+              "url": "https://t.co/zIzmnMn2vp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110593495375454608",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110593192739713025"
+          },
+          {
+            "media_key": "3_2110593228512915456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110238039486374141",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "冰棍账号被封号了，但是截图在这里，我不明白我自己想变好你给我扣帽子是什么，我都不明白你怎么想出来这种想法的这和我的话没有任何关系\n是非对错我觉得大家都能知道的 https://t.co/DPEkFD2kzV https://t.co/zIzmnMn2vp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2110594052253208949",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1789187234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098629432894427136/JzYe6f7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1231,
+          "following_count": 88,
+          "like_count": 946,
+          "listed_count": 5,
+          "media_count": 229,
+          "tweet_count": 1292
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

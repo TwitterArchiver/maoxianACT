@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2113174634816524580",
+    "created_at": "2026-10-22T07:44:28.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:44:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113174634816524580"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ppkorevaar/sta…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/ppkorevaar/status/2112991230909202613",
+          "start": 14,
+          "url": "https://t.co/l0DNGLybJC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113174634816524580",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112991230909202613",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "希望能够去Apple 工作 https://t.co/l0DNGLybJC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2113174634816524580",
+        "created_at": "2026-10-22T07:44:28.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:44:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113174634816524580"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ppkorevaar/sta…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/ppkorevaar/status/2112991230909202613",
+              "start": 14,
+              "url": "https://t.co/l0DNGLybJC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113174634816524580",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112991230909202613",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "希望能够去Apple 工作 https://t.co/l0DNGLybJC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "14068705",
+        "conversation_id": "2112991228711325773",
+        "created_at": "2026-10-21T19:35:41.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T20:35:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112991230909202613"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Apply for a Product Designer, Apple Weather job at Apple. Read about the role and find out if it’s right for you.",
+              "display_url": "jobs.apple.com/en-us/details/…",
+              "end": 55,
+              "expanded_url": "https://jobs.apple.com/en-us/details/200688180-0670/product-designer-apple-weather?team=DESGN",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2112991248000966656/ChZqceyR?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112991248000966656/ChZqceyR?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 32,
+              "status": 200,
+              "title": "Product Designer, Apple Weather - Jobs - Careers at Apple",
+              "unwound_url": "https://jobs.apple.com/en-us/details/200688180-0670/product-designer-apple-weather?team=DESGN",
+              "url": "https://t.co/dxcmijMq0A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112991230909202613",
+        "in_reply_to_user_id": "14068705",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 7845,
+          "like_count": 50,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112991228711325773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Please use this link to apply.\n\nhttps://t.co/dxcmijMq0A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2113174634816524580",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1283,
+          "following_count": 88,
+          "like_count": 968,
+          "listed_count": 4,
+          "media_count": 240,
+          "tweet_count": 1369
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-03-02T13:54:00.000Z",
+        "description": "Design at Apple ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dribbble.com/ppkorevaar",
+                "end": 23,
+                "expanded_url": "https://www.dribbble.com/ppkorevaar",
+                "start": 0,
+                "url": "https://t.co/DNOeIfqS08"
+              }
+            ]
+          }
+        },
+        "id": "14068705",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2113047370292461992",
+        "name": "Pieter Korevaar",
+        "pinned_tweet_id": "1655894405163765760",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1656225484525518855/4DXC578g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5773,
+          "following_count": 469,
+          "like_count": 11014,
+          "listed_count": 71,
+          "media_count": 1524,
+          "tweet_count": 12398
+        },
+        "url": "https://t.co/DNOeIfqS08",
+        "username": "ppkorevaar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

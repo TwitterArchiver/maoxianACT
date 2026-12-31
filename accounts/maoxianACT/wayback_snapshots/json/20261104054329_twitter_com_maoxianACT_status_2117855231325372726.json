@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2117799305444733130",
+    "created_at": "2026-11-04T05:43:29.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:43:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117855231325372726"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2117855231325372726",
+    "in_reply_to_user_id": "2029061443568713731",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117799305444733130",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不出原味内裤。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2868,
+        "media_key": "3_2117799294292185089",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPvPNHb0AELRLx.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2868,
+        "media_key": "3_2117799294325682176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPvPNPa8AAOELK.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2868,
+        "media_key": "3_2117799294266982400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPvPNBbQAAF6xi.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2868,
+        "media_key": "3_2117799294313054208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWPvPNMaQAAeuYI.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2117799305444733130",
+        "created_at": "2026-11-04T05:43:29.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:43:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117855231325372726"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117855231325372726",
+        "in_reply_to_user_id": "2029061443568713731",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117799305444733130",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不出原味内裤。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117799294292185089",
+            "3_2117799294325682176",
+            "3_2117799294266982400",
+            "3_2117799294313054208"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117799305444733130",
+        "created_at": "2026-11-04T02:01:15.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T03:01:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117799305444733130"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JdPhqvfIIS",
+              "end": 63,
+              "expanded_url": "https://x.com/maoxianACT/status/2117799305444733130/photo/1",
+              "media_key": "3_2117799294292185089",
+              "start": 40,
+              "url": "https://t.co/JdPhqvfIIS"
+            },
+            {
+              "display_url": "pic.x.com/JdPhqvfIIS",
+              "end": 63,
+              "expanded_url": "https://x.com/maoxianACT/status/2117799305444733130/photo/1",
+              "media_key": "3_2117799294325682176",
+              "start": 40,
+              "url": "https://t.co/JdPhqvfIIS"
+            },
+            {
+              "display_url": "pic.x.com/JdPhqvfIIS",
+              "end": 63,
+              "expanded_url": "https://x.com/maoxianACT/status/2117799305444733130/photo/1",
+              "media_key": "3_2117799294266982400",
+              "start": 40,
+              "url": "https://t.co/JdPhqvfIIS"
+            },
+            {
+              "display_url": "pic.x.com/JdPhqvfIIS",
+              "end": 63,
+              "expanded_url": "https://x.com/maoxianACT/status/2117799305444733130/photo/1",
+              "media_key": "3_2117799294313054208",
+              "start": 40,
+              "url": "https://t.co/JdPhqvfIIS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117799305444733130",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117799294292185089"
+          },
+          {
+            "media_key": "3_2117799294325682176"
+          },
+          {
+            "media_key": "3_2117799294266982400"
+          },
+          {
+            "media_key": "3_2117799294313054208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 508,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人愿意买我的东西吗，实在不行我卖点原味内裤（bushi（（林海阔出的馊主意！ https://t.co/JdPhqvfIIS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2117855231325372726",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1362,
+          "following_count": 88,
+          "like_count": 1036,
+          "listed_count": 4,
+          "media_count": 250,
+          "tweet_count": 1494
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

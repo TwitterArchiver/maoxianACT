@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2114682767787409496",
+    "created_at": "2026-10-26T11:37:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T12:37:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114682767787409496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2015961651476860928",
+          "start": 3,
+          "username": "biLieb67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114682767787409496",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 639
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114376713270440165",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @biLieb67: Transgender people are not pedophiles.\nTransgender people are not groomers.\nTransgender people are not predators.\nTransgender…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2114682767787409496",
+        "created_at": "2026-10-26T11:37:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:37:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114682767787409496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2015961651476860928",
+              "start": 3,
+              "username": "biLieb67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114682767787409496",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 639
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114376713270440165",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @biLieb67: Transgender people are not pedophiles.\nTransgender people are not groomers.\nTransgender people are not predators.\nTransgender…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015961651476860928",
+        "conversation_id": "2114376713270440165",
+        "created_at": "2026-10-25T15:21:06.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:21:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114376713270440165"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114376713270440165",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Transgender people are not pedophiles.\nTransgender people are not groomers.\nTransgender people are not predators.\nTransgender people are not terrorists.\nTransgender people are not mentally ill.\nTransgender people are not a trend.\nTransgender people are not a political ideology.\nTransgender people are not a social contagion.\nTransgender people are not...\n\nTransgender people are musicians, lawyers, scientists, doctors, plumbers, mechanics, electricians, truck drivers, nurses, cooks, veterans, wives, husbands...\n\nThey are your sons, daughters, moms, dads, uncles, cousins, neighbors, and friends...\n\nTransgender people are people just like you.\n\nWe have hopes, dreams, fears, doubts, and feelings. We just want to live our lives in peace, and be happy.\n\nJust like you."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 158,
+          "impression_count": 28923,
+          "like_count": 2616,
+          "quote_count": 14,
+          "reply_count": 228,
+          "retweet_count": 639
+        },
+        "reply_settings": "everyone",
+        "text": "Transgender people are not pedophiles.\nTransgender people are not groomers.\nTransgender people are not predators.\nTransgender people are not terrorists.\nTransgender people are not mentally ill.\nTransgender people are not a trend.\nTransgender people are not a political ideology."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2114682767787409496",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1305,
+          "following_count": 89,
+          "like_count": 975,
+          "listed_count": 4,
+          "media_count": 242,
+          "tweet_count": 1393
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T01:35:08.000Z",
+        "description": "58 | ND/ASD/TS | Guitar fixer, Photog, Songsmith & Incorrigible Wise Ass | No DM\nHRT:12/20/25 | *40% 🏳️‍⚧️\n\nHRT is medicine.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bilie.bandcamp.com",
+                "end": 23,
+                "expanded_url": "https://bilie.bandcamp.com",
+                "start": 0,
+                "url": "https://t.co/2RF8qph4AG"
+              }
+            ]
+          }
+        },
+        "id": "2015961651476860928",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2114550208197701941",
+        "name": "bilLi 🏳️‍⚧️",
+        "pinned_tweet_id": "2113658991511327042",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015961651476860928/1792518226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111827112231317504/B8PWgHTl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205,
+          "following_count": 208,
+          "like_count": 11151,
+          "listed_count": 1,
+          "media_count": 512,
+          "tweet_count": 4972
+        },
+        "url": "https://t.co/2RF8qph4AG",
+        "username": "biLieb67",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

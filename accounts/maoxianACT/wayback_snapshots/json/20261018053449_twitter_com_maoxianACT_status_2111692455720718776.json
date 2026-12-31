@@ -1,0 +1,713 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111011561355800577",
+        "3_2111011570738417664",
+        "3_2111011583480782848"
+      ],
+      "media_source_tweet_id": [
+        "2111011640334565380",
+        "2111011640334565380",
+        "2111011640334565380"
+      ]
+    },
+    "author_id": "2029061443568713731",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1303989823011606528",
+          "name": "Tech events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10044903039",
+          "name": "Apple - iOS"
+        }
+      }
+    ],
+    "conversation_id": "2111692455720718776",
+    "created_at": "2026-10-18T05:34:49.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T06:34:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111692455720718776"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "247998634",
+          "start": 3,
+          "username": "oh_Roach"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Kr0sxlGHry",
+          "end": 70,
+          "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+          "media_key": "3_2111011561355800577",
+          "start": 47,
+          "url": "https://t.co/Kr0sxlGHry"
+        },
+        {
+          "display_url": "pic.x.com/Kr0sxlGHry",
+          "end": 70,
+          "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+          "media_key": "3_2111011570738417664",
+          "start": 47,
+          "url": "https://t.co/Kr0sxlGHry"
+        },
+        {
+          "display_url": "pic.x.com/Kr0sxlGHry",
+          "end": 70,
+          "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+          "media_key": "3_2111011583480782848",
+          "start": 47,
+          "url": "https://t.co/Kr0sxlGHry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111692455720718776",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111011561355800577"
+      },
+      {
+        "media_key": "3_2111011570738417664"
+      },
+      {
+        "media_key": "3_2111011583480782848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 257
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111011640334565380",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @oh_Roach: 起猛了？？？？\n\n老外好像把iOS逆向移植了？？\n\n创造历史？！ https://t.co/Kr0sxlGHry"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2403,
+        "media_key": "3_2111011561355800577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvR1Jda8AEkUA0.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2403,
+        "media_key": "3_2111011570738417664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvR1saaUAAWMM3.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2403,
+        "media_key": "3_2111011583480782848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvR2b4bYAAllYL.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111011561355800577",
+            "3_2111011570738417664",
+            "3_2111011583480782848"
+          ],
+          "media_source_tweet_id": [
+            "2111011640334565380",
+            "2111011640334565380",
+            "2111011640334565380"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2111692455720718776",
+        "created_at": "2026-10-18T05:34:49.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:34:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111692455720718776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "247998634",
+              "start": 3,
+              "username": "oh_Roach"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kr0sxlGHry",
+              "end": 70,
+              "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+              "media_key": "3_2111011561355800577",
+              "start": 47,
+              "url": "https://t.co/Kr0sxlGHry"
+            },
+            {
+              "display_url": "pic.x.com/Kr0sxlGHry",
+              "end": 70,
+              "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+              "media_key": "3_2111011570738417664",
+              "start": 47,
+              "url": "https://t.co/Kr0sxlGHry"
+            },
+            {
+              "display_url": "pic.x.com/Kr0sxlGHry",
+              "end": 70,
+              "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+              "media_key": "3_2111011583480782848",
+              "start": 47,
+              "url": "https://t.co/Kr0sxlGHry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111692455720718776",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111011561355800577"
+          },
+          {
+            "media_key": "3_2111011570738417664"
+          },
+          {
+            "media_key": "3_2111011583480782848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 257
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111011640334565380",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @oh_Roach: 起猛了？？？？\n\n老外好像把iOS逆向移植了？？\n\n创造历史？！ https://t.co/Kr0sxlGHry"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111011561355800577",
+            "3_2111011570738417664",
+            "3_2111011583480782848"
+          ]
+        },
+        "author_id": "247998634",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2111011640334565380",
+        "created_at": "2026-10-16T08:29:30.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:29:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111011640334565380"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kr0sxlGHry",
+              "end": 56,
+              "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+              "media_key": "3_2111011561355800577",
+              "start": 33,
+              "url": "https://t.co/Kr0sxlGHry"
+            },
+            {
+              "display_url": "pic.x.com/Kr0sxlGHry",
+              "end": 56,
+              "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+              "media_key": "3_2111011570738417664",
+              "start": 33,
+              "url": "https://t.co/Kr0sxlGHry"
+            },
+            {
+              "display_url": "pic.x.com/Kr0sxlGHry",
+              "end": 56,
+              "expanded_url": "https://x.com/oh_Roach/status/2111011640334565380/photo/1",
+              "media_key": "3_2111011583480782848",
+              "start": 33,
+              "url": "https://t.co/Kr0sxlGHry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111011640334565380",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111011561355800577"
+          },
+          {
+            "media_key": "3_2111011570738417664"
+          },
+          {
+            "media_key": "3_2111011583480782848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1755,
+          "impression_count": 540242,
+          "like_count": 4038,
+          "quote_count": 75,
+          "reply_count": 281,
+          "retweet_count": 257
+        },
+        "reply_settings": "everyone",
+        "text": "起猛了？？？？\n\n老外好像把iOS逆向移植了？？\n\n创造历史？！ https://t.co/Kr0sxlGHry"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2111692455720718776",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098629432894427136/JzYe6f7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1243,
+          "following_count": 89,
+          "like_count": 963,
+          "listed_count": 5,
+          "media_count": 233,
+          "tweet_count": 1323
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-02-06T01:29:27.000Z",
+        "description": "1994 / 全栈程序员\n游戏 / 婚庆 / 工业物联网 / 低空经济 / AI赋能企业\ncodex / grok / \n深耕AI..出海..\nAll in SI",
+        "id": "247998634",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111692320789922005",
+        "name": "卡皮芭拉",
+        "pinned_tweet_id": "2111362838627582337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/247998634/1791307568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109273394210656256/Zp6Qang__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4814,
+          "following_count": 5317,
+          "like_count": 1461,
+          "listed_count": 3,
+          "media_count": 260,
+          "tweet_count": 7712
+        },
+        "url": "",
+        "username": "oh_Roach",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

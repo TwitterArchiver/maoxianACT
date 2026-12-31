@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2116205629476089983",
+    "created_at": "2026-10-30T16:28:33.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T17:28:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116205629476089983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2083858416402079745",
+          "start": 3,
+          "username": "EvansRichter"
+        },
+        {
+          "end": 29,
+          "id": "2015838578337820672",
+          "start": 18,
+          "username": "Luna_vvvuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116205629476089983",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116198073567494221",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EvansRichter: @Luna_vvvuu 办案人员以“承认即可减轻行政拘留期限”为利益诱饵，诱导当事人作出不利于自身的违法自认，这属于明确的诱供，但奈何你国就这国情。\n其实你死不承认，大概率会没事，但没办法，摊上这片土地了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2116205629476089983",
+        "created_at": "2026-10-30T16:28:33.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:28:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116205629476089983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2083858416402079745",
+              "start": 3,
+              "username": "EvansRichter"
+            },
+            {
+              "end": 29,
+              "id": "2015838578337820672",
+              "start": 18,
+              "username": "Luna_vvvuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116205629476089983",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116198073567494221",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EvansRichter: @Luna_vvvuu 办案人员以“承认即可减轻行政拘留期限”为利益诱饵，诱导当事人作出不利于自身的违法自认，这属于明确的诱供，但奈何你国就这国情。\n其实你死不承认，大概率会没事，但没办法，摊上这片土地了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2116181864935542822",
+        "created_at": "2026-10-30T15:58:32.000Z",
+        "display_text_range": [
+          12,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:58:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116198073567494221"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2015838578337820672",
+              "start": 0,
+              "username": "Luna_vvvuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116198073567494221",
+        "in_reply_to_user_id": "2015838578337820672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 54,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116181864935542822",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Luna_vvvuu 办案人员以“承认即可减轻行政拘留期限”为利益诱饵，诱导当事人作出不利于自身的违法自认，这属于明确的诱供，但奈何你国就这国情。\n其实你死不承认，大概率会没事，但没办法，摊上这片土地了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 117,
+                "start": 106,
+                "username": "moningmeng"
+              },
+              {
+                "end": 131,
+                "start": 120,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 143,
+                "start": 134,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2116205629476089983",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 89,
+          "like_count": 1025,
+          "listed_count": 4,
+          "media_count": 248,
+          "tweet_count": 1468
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 \n07\n小号@AurelianOrient\n自由意志共产主义\n马克思主义\nLGBTQ+全友好  \n🇵🇸🕊️\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 8,
+                "username": "AurelianOrient"
+              }
+            ]
+          }
+        },
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116204921523712303",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 565,
+          "following_count": 1279,
+          "like_count": 20352,
+          "listed_count": 0,
+          "media_count": 170,
+          "tweet_count": 5108
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-26T17:25:44.000Z",
+        "description": "精神病大集合体\n长居澳洲",
+        "id": "2015838578337820672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116204700962041992",
+        "name": "Luna",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112340786172116992/pgAH2l_Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 76,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "Luna_vvvuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2117658299860701416",
+    "created_at": "2026-11-03T16:40:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T17:40:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117658299860701416"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2035701441223147521",
+          "start": 3,
+          "username": "zhaohym6zw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117658299860701416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117468999122587760",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhaohym6zw: 不想被条子抓之后手机几乎被查个遍的可以看看：\n\n手机被拿去采集数据之前能关机尽可能关机。手机取证最常用就是你被查的时候直接问你密码，很多人在那时候脑子没转过来就说了\n\n如果你在用国产安卓的，BFU也比AFU难提取数据（但是国产安卓加密参差不齐，而…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2117658299860701416",
+        "created_at": "2026-11-03T16:40:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:40:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117658299860701416"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2035701441223147521",
+              "start": 3,
+              "username": "zhaohym6zw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117658299860701416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117468999122587760",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhaohym6zw: 不想被条子抓之后手机几乎被查个遍的可以看看：\n\n手机被拿去采集数据之前能关机尽可能关机。手机取证最常用就是你被查的时候直接问你密码，很多人在那时候脑子没转过来就说了\n\n如果你在用国产安卓的，BFU也比AFU难提取数据（但是国产安卓加密参差不齐，而…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035701441223147521",
+        "conversation_id": "2117468999122587760",
+        "created_at": "2026-11-03T04:08:44.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:08:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117468999122587760"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117468999122587760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "不想被条子抓之后手机几乎被查个遍的可以看看：\n\n手机被拿去采集数据之前能关机尽可能关机。手机取证最常用就是你被查的时候直接问你密码，很多人在那时候脑子没转过来就说了\n\n如果你在用国产安卓的，BFU也比AFU难提取数据（但是国产安卓加密参差不齐，而且厂商配合度比较高）\n\n如果你觉得你扛不住审问就用pixel刷\ngraphene OS系统\ngraphene OS有胁迫密码，输入胁迫密码之后自动抹除手机所有数据，而且每18小时自动重启把你的手机踹进BFU模式\n\n（BFU攻击面比AFU小得多，取证工具主要依赖软件漏洞，多在 AFU 状态下有效；进入 BFU后，受 Secure Enclave 速率限制和加密保护，强密码下本地数据极难完整提取。\n苹果IOS18.1以后是自动进入BFU是72小时） \n\nIOS只要iCloud不在云上贵州或在云上贵州开了高级数据保护就中国警察几乎无法提取云上数据\n\n苹果手机一定要及时更新系统，而且别再用苹果11及以前的机型，有硬件漏洞（苹果12也不贵能换尽量换）之后只要被抓的时候关机无伦开不开锁定模式（当然开了最好）都几乎无法提取数据。\n（iPhone17以后还有硬件级内存安全大幅加强，对安全特别在意的可以考虑换机）\n\n这么做之后只要你自己扛住审问不说密码，警察几乎无法提取本地数据。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 19268,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不想被条子抓之后手机几乎被查个遍的可以看看：\n\n手机被拿去采集数据之前能关机尽可能关机。手机取证最常用就是你被查的时候直接问你密码，很多人在那时候脑子没转过来就说了\n\n如果你在用国产安卓的，BFU也比AFU难提取数据（但是国产安卓加密参差不齐，而且厂商配合度比较高）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2117658299860701416",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1358,
+          "following_count": 88,
+          "like_count": 1034,
+          "listed_count": 4,
+          "media_count": 249,
+          "tweet_count": 1491
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-22T12:56:38.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xiyuai.cc",
+                "end": 23,
+                "expanded_url": "http://xiyuai.cc",
+                "start": 0,
+                "url": "https://t.co/W9ijYelPmL"
+              }
+            ]
+          }
+        },
+        "id": "2035701441223147521",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117574710963925042",
+        "name": "dimang",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035701441223147521/1790945678",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115123522263744512/9pxoa1V6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 125,
+          "like_count": 191,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 61
+        },
+        "url": "https://t.co/W9ijYelPmL",
+        "username": "zhaohym6zw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

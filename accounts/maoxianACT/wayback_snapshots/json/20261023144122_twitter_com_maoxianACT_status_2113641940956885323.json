@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2113641940956885323",
+    "created_at": "2026-10-23T14:41:22.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T15:41:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113641940956885323"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/maoxianact/sta…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/maoxianact/status/2113603652216922503",
+          "start": 16,
+          "url": "https://t.co/nyt0Cdua3P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113641940956885323",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113603652216922503",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "做出来了，有很多bug，明天改 https://t.co/nyt0Cdua3P"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2113641940956885323",
+        "created_at": "2026-10-23T14:41:22.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:41:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113641940956885323"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maoxianact/sta…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/maoxianact/status/2113603652216922503",
+              "start": 16,
+              "url": "https://t.co/nyt0Cdua3P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113641940956885323",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113603652216922503",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "做出来了，有很多bug，明天改 https://t.co/nyt0Cdua3P"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2113603652216922503",
+        "created_at": "2026-10-23T12:09:14.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:09:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113603652216922503"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113603652216922503",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "打算做一个查分动态网站，域名已经弄好了\n大概内容是自己可以导入自己的成绩\n小猫bot可以和你聊天帮你分析分数\n（模型还是Deepseek-v4flash哈哈）\n然后可以根据你的分数查看适合的学校，当前弄了985，211，重点，普通\n大专还没弄\n然后还有学校的详细介绍和专业及分数\n这个网站免费开放，我自己用，我同学用，大家都可以用的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 200,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打算做一个查分动态网站，域名已经弄好了\n大概内容是自己可以导入自己的成绩\n小猫bot可以和你聊天帮你分析分数\n（模型还是Deepseek-v4flash哈哈）\n然后可以根据你的分数查看适合的学校，当前弄了985，211，重点，普通\n大专还没弄\n然后还有学校的详细介绍和专业及分数"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2113641940956885323",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1301,
+          "following_count": 89,
+          "like_count": 972,
+          "listed_count": 4,
+          "media_count": 241,
+          "tweet_count": 1383
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

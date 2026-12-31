@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2118874809232953686",
+    "created_at": "2026-11-07T01:14:55.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T02:14:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118874809232953686"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qingyue820/sta…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/qingyue820/status/2118025418968318203",
+          "start": 25,
+          "url": "https://t.co/poTg7e4PfU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118874809232953686",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118025418968318203",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不太好说，这个作者是币圈AI届的，有造假可能性 https://t.co/poTg7e4PfU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1838,
+        "media_key": "3_2118025396507869184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS84FgbgAAwSlG.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1982,
+        "media_key": "3_2118025405827588096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS84oObIAA0E_a.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1888,
+        "media_key": "3_2118025412181950464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS84_5bAAAFZNw.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2118874809232953686",
+        "created_at": "2026-11-07T01:14:55.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T02:14:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118874809232953686"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qingyue820/sta…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/qingyue820/status/2118025418968318203",
+              "start": 25,
+              "url": "https://t.co/poTg7e4PfU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118874809232953686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118025418968318203",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不太好说，这个作者是币圈AI届的，有造假可能性 https://t.co/poTg7e4PfU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118025396507869184",
+            "3_2118025405827588096",
+            "3_2118025412181950464"
+          ]
+        },
+        "author_id": "1746470058761887744",
+        "conversation_id": "2118025418968318203",
+        "created_at": "2026-11-04T16:59:45.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:59:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118025418968318203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QP3v2cltlO",
+              "end": 106,
+              "expanded_url": "https://x.com/qingyue820/status/2118025418968318203/photo/1",
+              "media_key": "3_2118025396507869184",
+              "start": 83,
+              "url": "https://t.co/QP3v2cltlO"
+            },
+            {
+              "display_url": "pic.x.com/QP3v2cltlO",
+              "end": 106,
+              "expanded_url": "https://x.com/qingyue820/status/2118025418968318203/photo/1",
+              "media_key": "3_2118025405827588096",
+              "start": 83,
+              "url": "https://t.co/QP3v2cltlO"
+            },
+            {
+              "display_url": "pic.x.com/QP3v2cltlO",
+              "end": 106,
+              "expanded_url": "https://x.com/qingyue820/status/2118025418968318203/photo/1",
+              "media_key": "3_2118025412181950464",
+              "start": 83,
+              "url": "https://t.co/QP3v2cltlO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118025418968318203",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118025396507869184"
+          },
+          {
+            "media_key": "3_2118025405827588096"
+          },
+          {
+            "media_key": "3_2118025412181950464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "《恋与深空》、《奇迹暖暖》之父——叠纸创始人姚润昊在东京塔下溜女 m 被扒出来了。\n\n我倒不觉得匪夷所思，相反，就是“这种人”做出市场反应好的女性向作品才是正常的。\n\n很多人是分不清白马王子和白马王子综合征的区别，有个词叫社会化程度不足，现在社会上有大量心智化程度不足的人，简单说，就是理解自己和他人的行为背后存在复杂心理活动的能力不足。\n\n主要表现就是他们的逻辑能力和情景推演能力不足以去让自己 get 到一个行为背后真正的原因，以及预料到某些因素会最终导向的结果，所以他们认知里的一切因果都来自于想象，或者主流价值观，或者文学艺术作品。\n\n这导致他们会刻板地认为：\n温柔体贴的人，一定是好人。\n有责任感的人，一定不会出轨。\n愿意为女性付出的男性，一定尊重女性。\n喜欢支配关系的人，一定不懂得尊重别人。\n\n但现实是一个真正尊重女性、理解女性的人，未必符合大众想象中温文尔雅、克己复礼的君子形象。这种传统印象里面的君子形象如果出现在大家身边，千万要小心，不是岳不群就是杀猪盘。\n\n姚润昊搞 sm，只能说太正常，太敬业了，\n各位姐妹可以想一想，现实生活中你们讨厌的那种“国男”，是不是大部分看见《恋与深空》，看见《奇迹暖暖》都要喷几句，都要冷嘲热讽几句？但这些男的可能在姚润昊事件涉及的传统价值观这块和姐妹们更“统一战线”，这些男的里面可能反而真的没什么“s”和“dom”。\n\n有一个冷知识是，除了那种不花钱就玩不到的 S，以及花了钱也玩不到的 S以外，大部分 S 和 DOM 都是心思非常敏感细腻，懂女性需求的，而且洞察力和观察力都很强。\n\n这就有一个和常识相悖的点，一个真正擅长扮演 Dom 的人，未必是性格粗暴，反而可能具有很强的情绪感知能力。当然，是否理解别人的情绪和是否在乎别人的情绪也是两码事。\n\n就像姚润昊出不出轨和他爱不爱老婆真的也是两码事。爱一个人、忠诚于一个人、只对一个人产生性欲，是三个不同的概念。\n\n一个人是否爱妻子，与他是否对其他女性产生性欲，并不是互斥关系。一个人可能既深情又滥情，既有责任感又有私欲。人性从来不是非黑即白的。\n\n爱也不是一种能够自动约束全部行为的道德能力。\n\n虽然我从不玩任何乙游，但我相信这 b 人绝对是算尊重女性的，他起码是认可女性有权拥有自己的欲望，且有权为自己的欲望消费的。不然是真的很难做出真正满足女性需求的产品，而且他那个公司搞不了这么成功。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2732,
+          "impression_count": 1093173,
+          "like_count": 6257,
+          "quote_count": 76,
+          "reply_count": 342,
+          "retweet_count": 438
+        },
+        "reply_settings": "everyone",
+        "text": "《恋与深空》、《奇迹暖暖》之父——叠纸创始人姚润昊在东京塔下溜女 m 被扒出来了。\n\n我倒不觉得匪夷所思，相反，就是“这种人”做出市场反应好的女性向作品才是正常的。 https://t.co/QP3v2cltlO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2118874809232953686",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1793893381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118601965139865601/2Fp0_4lQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1405,
+          "following_count": 88,
+          "like_count": 1061,
+          "listed_count": 4,
+          "media_count": 258,
+          "tweet_count": 1567
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-14T09:51:44.000Z",
+        "description": "AI/美股/资讯/投研/币圈一站式分享教学/\n直播通知/观点交流/私人微信/美股社群获取方式请进https://t.co/UeAXCqNvad",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+RN-t7Qw6hB42N…",
+                "end": 71,
+                "expanded_url": "https://t.me/+RN-t7Qw6hB42Njll",
+                "start": 48,
+                "url": "https://t.co/UeAXCqNvad"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@qingyuex",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@qingyuex",
+                "start": 0,
+                "url": "https://t.co/b8jhPrIfuH"
+              }
+            ]
+          }
+        },
+        "id": "1746470058761887744",
+        "is_identity_verified": false,
+        "location": "YouTube正在更新",
+        "most_recent_tweet_id": "2118742965053280617",
+        "name": "清月已经不困了",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1746470058761887744/1735252095",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1872408779700264961/olmDhjmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79683,
+          "following_count": 171,
+          "like_count": 282,
+          "listed_count": 234,
+          "media_count": 385,
+          "tweet_count": 2423
+        },
+        "url": "https://t.co/b8jhPrIfuH",
+        "username": "qingyue820",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

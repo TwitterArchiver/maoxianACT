@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118162686387343360"
+      ],
+      "media_source_tweet_id": [
+        "2118162694536827266"
+      ]
+    },
+    "author_id": "2029061443568713731",
+    "conversation_id": "2118281023968682390",
+    "created_at": "2026-11-05T09:55:26.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T10:55:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118281023968682390"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2064091111749267456",
+          "start": 3,
+          "username": "soKFNIilr"
+        },
+        {
+          "end": 29,
+          "id": "2078779772361232385",
+          "start": 15,
+          "username": "gaochao17lngs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ExV45jc4EA",
+          "end": 91,
+          "expanded_url": "https://x.com/soKFNIilr/status/2118162694536827266/photo/1",
+          "media_key": "3_2118162686387343360",
+          "start": 68,
+          "url": "https://t.co/ExV45jc4EA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118281023968682390",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118162686387343360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118162694536827266",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @soKFNIilr: @gaochao17lngs 与姆巴佩禁言有异曲同工之妙，先把你嘴捂住，再说姆巴佩沉默比失言更说明问题。 https://t.co/ExV45jc4EA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 391,
+        "media_key": "3_2118162686387343360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWU5vaKa0AAFtgh.jpg",
+        "width": 972
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118162686387343360"
+          ],
+          "media_source_tweet_id": [
+            "2118162694536827266"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "conversation_id": "2118281023968682390",
+        "created_at": "2026-11-05T09:55:26.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:55:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118281023968682390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2064091111749267456",
+              "start": 3,
+              "username": "soKFNIilr"
+            },
+            {
+              "end": 29,
+              "id": "2078779772361232385",
+              "start": 15,
+              "username": "gaochao17lngs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ExV45jc4EA",
+              "end": 91,
+              "expanded_url": "https://x.com/soKFNIilr/status/2118162694536827266/photo/1",
+              "media_key": "3_2118162686387343360",
+              "start": 68,
+              "url": "https://t.co/ExV45jc4EA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118281023968682390",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118162686387343360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118162694536827266",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @soKFNIilr: @gaochao17lngs 与姆巴佩禁言有异曲同工之妙，先把你嘴捂住，再说姆巴佩沉默比失言更说明问题。 https://t.co/ExV45jc4EA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118162686387343360"
+          ]
+        },
+        "author_id": "2064091111749267456",
+        "conversation_id": "2117954932909420785",
+        "created_at": "2026-11-05T02:05:14.000Z",
+        "display_text_range": [
+          15,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:05:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118162694536827266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2078779772361232385",
+              "start": 0,
+              "username": "gaochao17lngs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ExV45jc4EA",
+              "end": 76,
+              "expanded_url": "https://x.com/soKFNIilr/status/2118162694536827266/photo/1",
+              "media_key": "3_2118162686387343360",
+              "start": 53,
+              "url": "https://t.co/ExV45jc4EA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118162694536827266",
+        "in_reply_to_user_id": "2078779772361232385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118162686387343360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4750,
+          "like_count": 115,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117954932909420785",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gaochao17lngs 与姆巴佩禁言有异曲同工之妙，先把你嘴捂住，再说姆巴佩沉默比失言更说明问题。 https://t.co/ExV45jc4EA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 93,
+                "username": "meph4786"
+              },
+              {
+                "end": 113,
+                "start": 105,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 127,
+                "start": 116,
+                "username": "moningmeng"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 152,
+                "start": 143,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2118281023968682390",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 89,
+          "like_count": 1048,
+          "listed_count": 4,
+          "media_count": 251,
+          "tweet_count": 1510
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-08T21:05:50.000Z",
+        "description": "",
+        "id": "2064091111749267456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118278555411034275",
+        "name": "张雪峰老师",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064091994658570240/w0jd9gta_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 180,
+          "like_count": 376,
+          "listed_count": 0,
+          "media_count": 205,
+          "tweet_count": 1892
+        },
+        "url": "",
+        "username": "soKFNIilr",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T09:52:18.000Z",
+        "description": "07年大学生 ai爱好者",
+        "id": "2078779772361232385",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118280983363612838",
+        "name": "okaolu",
+        "pinned_tweet_id": "2108603458182094874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078779772361232385/1793167640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093645726404472832/6-KNDj36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10051,
+          "following_count": 7850,
+          "like_count": 1299,
+          "listed_count": 21,
+          "media_count": 178,
+          "tweet_count": 19961
+        },
+        "url": "",
+        "username": "gaochao17lngs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

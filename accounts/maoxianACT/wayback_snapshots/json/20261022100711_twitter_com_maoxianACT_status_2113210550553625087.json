@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2112734524065087865",
+    "created_at": "2026-10-22T10:07:11.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T11:07:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113210550553625087"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/maoxianact/sta…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/maoxianact/status/2113148883044065351",
+          "start": 28,
+          "url": "https://t.co/mYzENDK38g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113210550553625087",
+    "in_reply_to_user_id": "2029061443568713731",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113148883044065351",
+        "type": "quoted"
+      },
+      {
+        "id": "2112734524065087865",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "可以看一下我制作的傲娇小猫bot吗，感谢，有抽奖活动咪 https://t.co/mYzENDK38g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1196,
+        "media_key": "3_2113148873179041792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNptEdakAA20Ui.jpg",
+        "width": 1253
+      },
+      {
+        "height": 2059,
+        "media_key": "3_2113148872960913409",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNptDpaMAEMmp3.jpg",
+        "width": 1320
+      },
+      {
+        "height": 486,
+        "media_key": "3_2113148873166524416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNptEabkAAj1Eb.jpg",
+        "width": 880
+      },
+      {
+        "height": 885,
+        "media_key": "3_2113148872956821505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNptDobwAE5jfG.jpg",
+        "width": 880
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2112734524065087865",
+        "created_at": "2026-10-22T10:07:11.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:07:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113210550553625087"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maoxianact/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/maoxianact/status/2113148883044065351",
+              "start": 28,
+              "url": "https://t.co/mYzENDK38g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113210550553625087",
+        "in_reply_to_user_id": "2029061443568713731",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113148883044065351",
+            "type": "quoted"
+          },
+          {
+            "id": "2112734524065087865",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "可以看一下我制作的傲娇小猫bot吗，感谢，有抽奖活动咪 https://t.co/mYzENDK38g"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2112734524065087865",
+        "created_at": "2026-10-21T02:35:37.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T03:34:55.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112734346792866056",
+          "2112734524065087865"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112734524065087865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 18681,
+          "like_count": 350,
+          "quote_count": 2,
+          "reply_count": 29,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "反跨人骂我就跟骂滚木一样\n笑死我了\n\n“你天生就是个男的！”\n“我去谢谢你！”\n\n“你永远都不会成为女性”\n“哥们我出生就是女的🤣🤣”"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113148873179041792",
+            "3_2113148872960913409",
+            "3_2113148873166524416",
+            "3_2113148872956821505"
+          ]
+        },
+        "author_id": "2029061443568713731",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113148883044065351",
+        "created_at": "2026-10-22T06:02:08.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T07:02:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113148883044065351"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NUfDEiXFwo",
+              "end": 160,
+              "expanded_url": "https://x.com/maoxianACT/status/2113148883044065351/photo/1",
+              "media_key": "3_2113148873179041792",
+              "start": 137,
+              "url": "https://t.co/NUfDEiXFwo"
+            },
+            {
+              "display_url": "pic.x.com/NUfDEiXFwo",
+              "end": 160,
+              "expanded_url": "https://x.com/maoxianACT/status/2113148883044065351/photo/1",
+              "media_key": "3_2113148872960913409",
+              "start": 137,
+              "url": "https://t.co/NUfDEiXFwo"
+            },
+            {
+              "display_url": "pic.x.com/NUfDEiXFwo",
+              "end": 160,
+              "expanded_url": "https://x.com/maoxianACT/status/2113148883044065351/photo/1",
+              "media_key": "3_2113148873166524416",
+              "start": 137,
+              "url": "https://t.co/NUfDEiXFwo"
+            },
+            {
+              "display_url": "pic.x.com/NUfDEiXFwo",
+              "end": 160,
+              "expanded_url": "https://x.com/maoxianACT/status/2113148883044065351/photo/1",
+              "media_key": "3_2113148872956821505",
+              "start": 137,
+              "url": "https://t.co/NUfDEiXFwo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113148883044065351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113148873179041792"
+          },
+          {
+            "media_key": "3_2113148872960913409"
+          },
+          {
+            "media_key": "3_2113148873166524416"
+          },
+          {
+            "media_key": "3_2113148872956821505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "3.中国",
+                "end": 338,
+                "expanded_url": "http://3.xn--fiqs8s",
+                "start": 315,
+                "url": "https://t.co/VTBqrK7x4z"
+              }
+            ]
+          },
+          "text": "我想你们或许需要一个傲娇小猫bot！\nKitty live system（花枝猫）\n\n使用插件：8元/月\n私聊：10元/月\n群聊：15元/月\n原主（猫弦）主动添加至群聊和私聊不计费\n\n模型Deepseek v4.1flash,拥有视觉模型，可写代码（？）\n\n具体能做什么？\n\n小猫可以提供相关情绪价值，是一名很好的心理医生，你可以向他分享生活等等\n（可以私聊及群聊，为生活添加乐趣）\n\n且！小猫已经设立了三个常用的插件（以后会更新更多好玩的插件……）\n\n1.导出表情包：向小猫发送表情包并输入“导出”时，小猫可以按照文件发出\n\n2.解析抖音，小红书，tiktok，bilibili视频及图片（只允许自用，不允许发送到其他平台）\n\nhttps://t.co/VTBqrK7x4z节日时期主动发送相关内容\n\n如何获得？\n可私聊咨询猫弦：\nqq:3648457505\nWechat:maoxianACT\n\n我是只会vibe coding 的萌新，如果出现了问题请及时像我说明。！\n希望大家可以转发点赞一下，\n我会在11月1日进行抽奖（会有周边小礼品）感谢各位！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 353,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我想你们或许需要一个傲娇小猫bot！\nKitty live system（花枝猫）\n\n使用插件：8元/月\n私聊：10元/月\n群聊：15元/月\n原主（猫弦）主动添加至群聊和私聊不计费\n\n模型Deepseek v4.1flash,拥有视觉模型，可写代码（？）\n\n具体能做什么？ https://t.co/NUfDEiXFwo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2113210550553625087",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1288,
+          "following_count": 88,
+          "like_count": 968,
+          "listed_count": 4,
+          "media_count": 240,
+          "tweet_count": 1375
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

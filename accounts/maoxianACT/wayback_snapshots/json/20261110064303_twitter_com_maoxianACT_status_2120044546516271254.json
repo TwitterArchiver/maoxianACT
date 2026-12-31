@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Linux",
+          "id": "848959431836487680",
+          "name": "Linux"
+        }
+      }
+    ],
+    "conversation_id": "2120044546516271254",
+    "created_at": "2026-11-10T06:43:03.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T07:43:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120044546516271254"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1711302205914112000",
+          "start": 3,
+          "username": "gloridust1024"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120044546516271254",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119884024726630771",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gloridust1024: 赌上我的开发生涯，我发誓这一定是最好用的 Linux 输入法🥰\n\n🚀WowType：给 fcitx5 用的拼音输入法，移植WeType大多数特性。\n✍️ 长句一口气打完，按错键也能认出来\n⚡ 简拼、中英混打、越用越懂你\n🎙️ 按住右 Alt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38116,
+        "height": 1080,
+        "media_key": "13_2119883440644673537",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119883440644673537/img/lrR9mJQlx4-IEctH.jpg",
+        "public_metrics": {
+          "view_count": 13607
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119883440644673537/vid/avc1/640x360/usQLvDyIcuinQEwA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119883440644673537/pl/uePpZ_rnc2aWxXe6.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119883440644673537/vid/avc1/1920x1080/0aY6P6ykLqsZ5fqa.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119883440644673537/vid/avc1/480x270/QRUN_YwOfS9fkgpa.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119883440644673537/vid/avc1/1280x720/LadmOrZlichalDwV.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2120044546516271254",
+        "created_at": "2026-11-10T06:43:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:43:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120044546516271254"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1711302205914112000",
+              "start": 3,
+              "username": "gloridust1024"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120044546516271254",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119884024726630771",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gloridust1024: 赌上我的开发生涯，我发誓这一定是最好用的 Linux 输入法🥰\n\n🚀WowType：给 fcitx5 用的拼音输入法，移植WeType大多数特性。\n✍️ 长句一口气打完，按错键也能认出来\n⚡ 简拼、中英混打、越用越懂你\n🎙️ 按住右 Alt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119883440644673537"
+          ]
+        },
+        "author_id": "1711302205914112000",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Linux",
+              "id": "848959431836487680",
+              "name": "Linux"
+            }
+          }
+        ],
+        "conversation_id": "2119884024726630771",
+        "created_at": "2026-11-09T20:05:11.000Z",
+        "display_text_range": [
+          0,
+          165
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T21:05:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119884024726630771"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Contribute to Gloridust/WowType development by creating an account on GitHub.",
+              "display_url": "github.com/Gloridust/WowT…",
+              "end": 165,
+              "expanded_url": "https://github.com/Gloridust/WowType",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2119884032414773249/940G_CFP?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2119884032414773249/940G_CFP?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 142,
+              "status": 200,
+              "title": "GitHub - Gloridust/WowType",
+              "unwound_url": "https://github.com/Gloridust/WowType",
+              "url": "https://t.co/oeZsvl85nl"
+            },
+            {
+              "display_url": "pic.x.com/IA7cX8pfUx",
+              "end": 189,
+              "expanded_url": "https://x.com/gloridust1024/status/2119884024726630771/video/1",
+              "media_key": "13_2119883440644673537",
+              "start": 166,
+              "url": "https://t.co/IA7cX8pfUx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119884024726630771",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119883440644673537"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 410,
+          "impression_count": 21913,
+          "like_count": 400,
+          "quote_count": 2,
+          "reply_count": 46,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "赌上我的开发生涯，我发誓这一定是最好用的 Linux 输入法🥰\n\n🚀WowType：给 fcitx5 用的拼音输入法，移植WeType大多数特性。\n✍️ 长句一口气打完，按错键也能认出来\n⚡ 简拼、中英混打、越用越懂你\n🎙️ 按住右 Alt 说话，全程离线\n\n恳请大家体验、star：https://t.co/oeZsvl85nl https://t.co/IA7cX8pfUx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 学习python中 | 🍥🤍進步主義者 | 滴泪系 | 叫我富婆会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 高一生 | 老公@meph4786 姐姐@ouo_rua\n闺蜜@moningmeng 姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 88,
+                "username": "meph4786"
+              },
+              {
+                "end": 108,
+                "start": 100,
+                "username": "ouo_rua"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 135,
+                "start": 124,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 147,
+                "start": 138,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaHXn"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2120044546516271254",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2119464958035644437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1794149972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118601965139865601/2Fp0_4lQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1468,
+          "following_count": 79,
+          "like_count": 1085,
+          "listed_count": 4,
+          "media_count": 274,
+          "tweet_count": 1653
+        },
+        "url": "https://t.co/k5QWEwaHXn",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-09T08:47:07.000Z",
+        "description": "🛠️Dev/PM | Gen Z | 💭infp | 🏠远程工作&独立开发\n👆Developer of Tikmy | 油迹Pro｜阅迹Pro | 摇盒AI | Augur | 云微 WOC 3.9k ⭐\n💼 @HubitosAI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 115,
+                "start": 105,
+                "username": "HubitosAI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "isethan.me",
+                "end": 23,
+                "expanded_url": "http://isethan.me",
+                "start": 0,
+                "url": "https://t.co/9Ti47dNMZy"
+              }
+            ]
+          }
+        },
+        "id": "1711302205914112000",
+        "is_identity_verified": false,
+        "location": "Imagination ",
+        "most_recent_tweet_id": "2119930020475080886",
+        "name": "Ethan Zou",
+        "pinned_tweet_id": "2060951654514790590",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1711302205914112000/1696844047",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1711313988783640576/p-alaTy-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2732,
+          "following_count": 519,
+          "like_count": 1466,
+          "listed_count": 10,
+          "media_count": 199,
+          "tweet_count": 738
+        },
+        "url": "https://t.co/9Ti47dNMZy",
+        "username": "gloridust1024",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

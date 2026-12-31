@@ -1,0 +1,484 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2115629723053428803",
+    "created_at": "2026-10-29T02:20:07.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T03:20:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115629723053428803"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/aixuxuba/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/aixuxuba/status/2115294772336513256",
+          "start": 5,
+          "url": "https://t.co/k23SqeJ6pi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115629723053428803",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115294772336513256",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "欺软怕硬 https://t.co/k23SqeJ6pi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2796,
+        "media_key": "3_2115294766552449024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsJYgOaAAA6uT2.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2115629723053428803",
+        "created_at": "2026-10-29T02:20:07.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:20:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115629723053428803"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aixuxuba/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/aixuxuba/status/2115294772336513256",
+              "start": 5,
+              "url": "https://t.co/k23SqeJ6pi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115629723053428803",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115294772336513256",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "欺软怕硬 https://t.co/k23SqeJ6pi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115294766552449024"
+          ]
+        },
+        "author_id": "393528847",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The SpaceX CEO debates with the Alibaba founder at the World AI Conference in Shanghai.",
+              "id": "1166857805766131714",
+              "name": "Elon Musk and Jack Ma in discussion at World AI Conference in Shanghai"
+            }
+          }
+        ],
+        "conversation_id": "2115294772336513256",
+        "created_at": "2026-10-28T04:09:08.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:09:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115294772336513256"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KGKhcA3hZS",
+              "end": 185,
+              "expanded_url": "https://x.com/aixuxuba/status/2115294772336513256/photo/1",
+              "media_key": "3_2115294766552449024",
+              "start": 162,
+              "url": "https://t.co/KGKhcA3hZS"
+            },
+            {
+              "display_url": "x.com/elonmusk/statu…",
+              "end": 209,
+              "expanded_url": "https://twitter.com/elonmusk/status/1815187468691316946",
+              "start": 186,
+              "url": "https://t.co/xM4ThhUPx0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115294772336513256",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115294766552449024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这就有点离谱了。\n\n姆巴佩一句“Chinese dictator”，中文圈直接炸了，声明、声讨、切割一套全上。\n\n结果我今天翻到马斯克2024年这条：直接把习近平P成小熊维尼花衣走秀，腰上还挂个大大的“CCP”。\n\n1.6亿浏览。\n\n然后呢？\n我怎么没见当时闹成今天这样？\n\n说实话，马斯克这个画面不比姆巴佩那句话猛多了？\n\n所以我现在真想问一句：\n\n这红线到底是画在地上的，还是画在人身上的？\n\n碰到姆巴佩就集体暴怒，碰到马斯克就突然看不见了？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 149895,
+          "like_count": 540,
+          "quote_count": 3,
+          "reply_count": 45,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "1815187468691316946",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就有点离谱了。\n\n姆巴佩一句“Chinese dictator”，中文圈直接炸了，声明、声讨、切割一套全上。\n\n结果我今天翻到马斯克2024年这条：直接把习近平P成小熊维尼花衣走秀，腰上还挂个大大的“CCP”。\n\n1.6亿浏览。\n\n然后呢？\n我怎么没见当时闹成今天这样？\n\n说实话，马斯克这个画面不比姆巴佩那句话猛多了？ https://t.co/KGKhcA3hZS https://t.co/xM4ThhUPx0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女⚧️ | 喜欢物化数📐 | 老公@meph4786 \n闺蜜@moningmeng 姐姐@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 98,
+                "username": "meph4786"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "moningmeng"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2115629723053428803",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1792299522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112119797702184961/JQoCswZu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1327,
+          "following_count": 89,
+          "like_count": 1015,
+          "listed_count": 4,
+          "media_count": 246,
+          "tweet_count": 1427
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-18T17:34:17.000Z",
+        "description": "在中国成长，现居海外，喜爱旅行。\n\n主要记录不同社会里的普通生活、汽车与AI，也谈规则和中年选择。\n\n原尽量分清亲历、事实与个人判断，力求公正、清晰，不为任何阵营站台。",
+        "id": "393528847",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2115624138857697695",
+        "name": "巡夜人 David",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/393528847/1783852957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1638231373063544833/yuNmOGyp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6751,
+          "following_count": 7481,
+          "like_count": 115968,
+          "listed_count": 5,
+          "media_count": 200,
+          "tweet_count": 10858
+        },
+        "url": "",
+        "username": "aixuxuba",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

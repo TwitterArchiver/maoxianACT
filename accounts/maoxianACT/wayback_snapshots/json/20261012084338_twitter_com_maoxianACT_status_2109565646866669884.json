@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2029061443568713731",
+    "conversation_id": "2109565646866669884",
+    "created_at": "2026-10-12T08:43:38.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:43:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109565646866669884"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yurinb6666666/…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/yurinb6666666/status/2109539654429299076",
+          "start": 4,
+          "url": "https://t.co/9JNjzv2qPt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109565646866669884",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109539654429299076",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "像串的 https://t.co/9JNjzv2qPt"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029061443568713731",
+        "conversation_id": "2109565646866669884",
+        "created_at": "2026-10-12T08:43:38.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:43:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109565646866669884"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yurinb6666666/…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/yurinb6666666/status/2109539654429299076",
+              "start": 4,
+              "url": "https://t.co/9JNjzv2qPt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109565646866669884",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109539654429299076",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "像串的 https://t.co/9JNjzv2qPt"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938410494391685124",
+        "conversation_id": "2109451284751495299",
+        "created_at": "2026-10-12T07:00:21.000Z",
+        "display_text_range": [
+          13,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T08:00:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109539654429299076"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1649365408779214848",
+              "start": 0,
+              "username": "bolckAshley"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109539654429299076",
+        "in_reply_to_user_id": "1649365408779214848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109451284751495299",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bolckAshley 尬黑\n欧美天天让孩子找梦想 探索世界，听着挺好啊，怎么不想想这是资本主义给你灌的迷魂汤？\n 从小就教你个人自由，长大了谁还听国家安排？！\n人人都想着自己，那国家还怎么发展？\n还是咱们中国教育好，先读书考试，把本事学到手\n为国家做贡献，这才叫有出息！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T05:08:48.000Z",
+        "description": "| 非二元cat | 什么都不会的废物猫 | 🍥🏳️‍⚧️🤍進步主義者 | 繪畫 | 攝影 | 滴泪系 | 叫我富婆我会block | 平权⚖️ | 身份证性别为女 | 老公@meph4786 💗@nemuri_QAQ 老爸@wilf_lin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 87,
+                "username": "meph4786"
+              },
+              {
+                "end": 109,
+                "start": 98,
+                "username": "nemuri_QAQ"
+              },
+              {
+                "end": 121,
+                "start": 112,
+                "username": "wilf_lin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "maoxianACT.top",
+                "end": 23,
+                "expanded_url": "http://maoxianACT.top",
+                "start": 0,
+                "url": "https://t.co/k5QWEwaa7P"
+              }
+            ]
+          }
+        },
+        "id": "2029061443568713731",
+        "is_identity_verified": false,
+        "location": "江浙沪皖和山东",
+        "most_recent_tweet_id": "2109565646866669884",
+        "name": "猫弦ACT *🍥",
+        "pinned_tweet_id": "2109512978412482816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029061443568713731/1789187234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098629432894427136/JzYe6f7S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1185,
+          "following_count": 88,
+          "like_count": 938,
+          "listed_count": 5,
+          "media_count": 225,
+          "tweet_count": 1264
+        },
+        "url": "https://t.co/k5QWEwaa7P",
+        "username": "maoxianACT",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-27T01:34:37.000Z",
+        "description": "",
+        "id": "1938410494391685124",
+        "is_identity_verified": false,
+        "location": "Kanagawa-ken, Japan",
+        "most_recent_tweet_id": "2109550097692570036",
+        "name": "我爱我的国🇨🇳",
+        "pinned_tweet_id": "2106982833713799494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938410494391685124/1791173760",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106961581137596416/p_QeTzLS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 54,
+          "like_count": 1341,
+          "listed_count": 4,
+          "media_count": 3,
+          "tweet_count": 474
+        },
+        "url": "",
+        "username": "yurinb6666666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-04-21T10:52:19.000Z",
+        "description": "When words become empty, silence is power.                \n死こそが、責任の終焉である。\n親友ちゃん：@yuki40582",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 80,
+                "username": "yuki40582"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fes.de",
+                "end": 23,
+                "expanded_url": "https://www.fes.de",
+                "start": 0,
+                "url": "https://t.co/7x8MsmOgUP"
+              }
+            ]
+          }
+        },
+        "id": "1649365408779214848",
+        "is_identity_verified": false,
+        "location": "Fukien, Republic of China",
+        "most_recent_tweet_id": "2109559461194949096",
+        "name": "アシェー 🇹🇼",
+        "pinned_tweet_id": "2103873263612973216",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649365408779214848/1791600090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109543284591017984/qbyC13Fd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4831,
+          "following_count": 2284,
+          "like_count": 45122,
+          "listed_count": 33,
+          "media_count": 2287,
+          "tweet_count": 25679
+        },
+        "url": "https://t.co/7x8MsmOgUP",
+        "username": "bolckAshley",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
